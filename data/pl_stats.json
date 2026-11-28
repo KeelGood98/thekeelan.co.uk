@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T01:28:55.554765+00:00",
+  "updated": "2026-11-28T15:37:31.684024+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -136,8 +136,8 @@
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalsFor": 20,
-      "played": 11
+      "goalsFor": 21,
+      "played": 12
     },
     {
       "name": "Liverpool",
@@ -163,7 +163,7 @@
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 9,
-      "played": 11
+      "played": 12
     },
     {
       "name": "Liverpool",
@@ -175,7 +175,7 @@
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalsAgainst": 11,
-      "played": 11
+      "played": 12
     }
   ],
   "goalDifferenceLeaders": [
@@ -194,8 +194,8 @@
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalDifference": 9,
-      "played": 11
+      "goalDifference": 10,
+      "played": 12
     },
     {
       "name": "Manchester City",
@@ -215,13 +215,13 @@
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 11,
+    "played": 12,
     "won": 1,
     "drawn": 5,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 14,
-    "goalsAgainst": 23,
-    "goalDifference": -9,
+    "goalsAgainst": 24,
+    "goalDifference": -10,
     "points": 8
   }
 }

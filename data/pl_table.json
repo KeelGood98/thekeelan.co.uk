@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T01:28:53.500474+00:00",
+  "updated": "2026-11-28T15:37:27.398241+00:00",
   "source": "football-data.org",
   "teams": [
     {
@@ -60,6 +60,34 @@
     },
     {
       "position": 5,
+      "name": "Brentford",
+      "fullName": "Brentford FC",
+      "badge": "https://crests.football-data.org/402.png",
+      "played": 12,
+      "won": 5,
+      "drawn": 5,
+      "lost": 2,
+      "goalsFor": 21,
+      "goalsAgainst": 11,
+      "goalDifference": 10,
+      "points": 20
+    },
+    {
+      "position": 6,
+      "name": "Leeds United",
+      "fullName": "Leeds United FC",
+      "badge": "https://crests.football-data.org/341.png",
+      "played": 12,
+      "won": 4,
+      "drawn": 6,
+      "lost": 2,
+      "goalsFor": 14,
+      "goalsAgainst": 9,
+      "goalDifference": 5,
+      "points": 18
+    },
+    {
+      "position": 7,
       "name": "Bournemouth",
       "fullName": "AFC Bournemouth",
       "badge": "https://crests.football-data.org/bournemouth.png",
@@ -71,34 +99,6 @@
       "goalsAgainst": 14,
       "goalDifference": 4,
       "points": 18
-    },
-    {
-      "position": 6,
-      "name": "Brentford",
-      "fullName": "Brentford FC",
-      "badge": "https://crests.football-data.org/402.png",
-      "played": 11,
-      "won": 4,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": 20,
-      "goalsAgainst": 11,
-      "goalDifference": 9,
-      "points": 17
-    },
-    {
-      "position": 7,
-      "name": "Leeds United",
-      "fullName": "Leeds United FC",
-      "badge": "https://crests.football-data.org/341.png",
-      "played": 11,
-      "won": 4,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": 14,
-      "goalsAgainst": 9,
-      "goalDifference": 5,
-      "points": 17
     },
     {
       "position": 8,
@@ -186,6 +186,20 @@
     },
     {
       "position": 14,
+      "name": "Coventry City",
+      "fullName": "Coventry City FC",
+      "badge": "https://crests.football-data.org/1076.png",
+      "played": 12,
+      "won": 4,
+      "drawn": 1,
+      "lost": 7,
+      "goalsFor": 13,
+      "goalsAgainst": 21,
+      "goalDifference": -8,
+      "points": 13
+    },
+    {
+      "position": 15,
       "name": "Nott'm Forest",
       "fullName": "Nottingham Forest FC",
       "badge": "https://crests.football-data.org/351.png",
@@ -196,20 +210,6 @@
       "goalsFor": 12,
       "goalsAgainst": 17,
       "goalDifference": -5,
-      "points": 12
-    },
-    {
-      "position": 15,
-      "name": "Coventry City",
-      "fullName": "Coventry City FC",
-      "badge": "https://crests.football-data.org/1076.png",
-      "played": 11,
-      "won": 4,
-      "drawn": 0,
-      "lost": 7,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
-      "goalDifference": -8,
       "points": 12
     },
     {
@@ -259,13 +259,13 @@
       "name": "Manchester United",
       "fullName": "Manchester United FC",
       "badge": "https://crests.football-data.org/66.png",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 5,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 14,
-      "goalsAgainst": 23,
-      "goalDifference": -9,
+      "goalsAgainst": 24,
+      "goalDifference": -10,
       "points": 8
     },
     {
