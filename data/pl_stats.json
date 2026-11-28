@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:37:31.684024+00:00",
+  "updated": "2026-11-28T23:43:24.936621+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -103,15 +103,15 @@
       "penalties": 0
     },
     {
-      "name": "Keane Lewis-Potter",
-      "firstName": "Keane",
-      "lastName": "Lewis-Potter",
+      "name": "Dominic Calvert-Lewin",
+      "firstName": "Dominic",
+      "lastName": "Calvert-Lewin",
       "nationality": "England",
-      "team": "Brentford",
-      "teamBadge": "https://crests.football-data.org/402.png",
-      "goals": 4,
-      "assists": 1,
-      "penalties": 0
+      "team": "Leeds United",
+      "teamBadge": "https://crests.football-data.org/341.png",
+      "goals": 5,
+      "assists": 2,
+      "penalties": 1
     }
   ],
   "bestAttacks": [
@@ -120,6 +120,12 @@
       "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 26,
       "played": 11
+    },
+    {
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalsFor": 24,
+      "played": 12
     },
     {
       "name": "Manchester City",
@@ -131,12 +137,6 @@
       "name": "Chelsea",
       "badge": "https://crests.football-data.org/61.png",
       "goalsFor": 22,
-      "played": 12
-    },
-    {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
-      "goalsFor": 21,
       "played": 12
     },
     {
@@ -186,16 +186,16 @@
       "played": 11
     },
     {
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalDifference": 13,
+      "played": 12
+    },
+    {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
       "goalDifference": 10,
       "played": 11
-    },
-    {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
-      "goalDifference": 10,
-      "played": 12
     },
     {
       "name": "Manchester City",
@@ -220,8 +220,8 @@
     "drawn": 5,
     "lost": 6,
     "goalsFor": 14,
-    "goalsAgainst": 24,
-    "goalDifference": -10,
+    "goalsAgainst": 27,
+    "goalDifference": -13,
     "points": 8
   }
 }

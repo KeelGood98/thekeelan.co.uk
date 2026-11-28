@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:37:27.398241+00:00",
+  "updated": "2026-11-28T23:43:20.762038+00:00",
   "source": "football-data.org",
   "teams": [
     {
@@ -67,9 +67,9 @@
       "won": 5,
       "drawn": 5,
       "lost": 2,
-      "goalsFor": 21,
+      "goalsFor": 24,
       "goalsAgainst": 11,
-      "goalDifference": 10,
+      "goalDifference": 13,
       "points": 20
     },
     {
@@ -78,13 +78,13 @@
       "fullName": "Leeds United FC",
       "badge": "https://crests.football-data.org/341.png",
       "played": 12,
-      "won": 4,
-      "drawn": 6,
+      "won": 5,
+      "drawn": 5,
       "lost": 2,
-      "goalsFor": 14,
+      "goalsFor": 17,
       "goalsAgainst": 9,
-      "goalDifference": 5,
-      "points": 18
+      "goalDifference": 8,
+      "points": 20
     },
     {
       "position": 7,
@@ -144,6 +144,20 @@
     },
     {
       "position": 11,
+      "name": "Aston Villa",
+      "fullName": "Aston Villa FC",
+      "badge": "https://crests.football-data.org/58.png",
+      "played": 12,
+      "won": 3,
+      "drawn": 6,
+      "lost": 3,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "goalDifference": -3,
+      "points": 15
+    },
+    {
+      "position": 12,
       "name": "Hull City",
       "fullName": "Hull City AFC",
       "badge": "https://crests.football-data.org/322.png",
@@ -154,20 +168,6 @@
       "goalsFor": 13,
       "goalsAgainst": 11,
       "goalDifference": 2,
-      "points": 14
-    },
-    {
-      "position": 12,
-      "name": "Aston Villa",
-      "fullName": "Aston Villa FC",
-      "badge": "https://crests.football-data.org/58.png",
-      "played": 11,
-      "won": 3,
-      "drawn": 5,
-      "lost": 3,
-      "goalsFor": 14,
-      "goalsAgainst": 17,
-      "goalDifference": -3,
       "points": 14
     },
     {
@@ -186,20 +186,6 @@
     },
     {
       "position": 14,
-      "name": "Coventry City",
-      "fullName": "Coventry City FC",
-      "badge": "https://crests.football-data.org/1076.png",
-      "played": 12,
-      "won": 4,
-      "drawn": 1,
-      "lost": 7,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
-      "goalDifference": -8,
-      "points": 13
-    },
-    {
-      "position": 15,
       "name": "Nott'm Forest",
       "fullName": "Nottingham Forest FC",
       "badge": "https://crests.football-data.org/351.png",
@@ -213,7 +199,35 @@
       "points": 12
     },
     {
+      "position": 15,
+      "name": "Ipswich Town",
+      "fullName": "Ipswich Town FC",
+      "badge": "https://crests.football-data.org/349.png",
+      "played": 12,
+      "won": 3,
+      "drawn": 3,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 24,
+      "goalDifference": -7,
+      "points": 12
+    },
+    {
       "position": 16,
+      "name": "Coventry City",
+      "fullName": "Coventry City FC",
+      "badge": "https://crests.football-data.org/1076.png",
+      "played": 12,
+      "won": 4,
+      "drawn": 0,
+      "lost": 8,
+      "goalsFor": 13,
+      "goalsAgainst": 24,
+      "goalDifference": -11,
+      "points": 12
+    },
+    {
+      "position": 17,
       "name": "Fulham",
       "fullName": "Fulham FC",
       "badge": "https://crests.football-data.org/63.png",
@@ -224,20 +238,6 @@
       "goalsFor": 11,
       "goalsAgainst": 13,
       "goalDifference": -2,
-      "points": 11
-    },
-    {
-      "position": 17,
-      "name": "Ipswich Town",
-      "fullName": "Ipswich Town FC",
-      "badge": "https://crests.football-data.org/349.png",
-      "played": 11,
-      "won": 3,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 15,
-      "goalsAgainst": 22,
-      "goalDifference": -7,
       "points": 11
     },
     {
@@ -264,8 +264,8 @@
       "drawn": 5,
       "lost": 6,
       "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDifference": -10,
+      "goalsAgainst": 27,
+      "goalDifference": -13,
       "points": 8
     },
     {
