@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:43:24.936621+00:00",
+  "updated": "2026-11-29T15:38:47.965981+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -37,6 +37,17 @@
       "penalties": 0
     },
     {
+      "name": "Marcus Tavernier",
+      "firstName": "Marcus",
+      "lastName": "Tavernier",
+      "nationality": "England",
+      "team": "Bournemouth",
+      "teamBadge": "https://crests.football-data.org/bournemouth.png",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 0
+    },
+    {
       "name": "Nicolas Jackson",
       "firstName": "Nicolas",
       "lastName": "Jackson",
@@ -55,18 +66,7 @@
       "team": "Bournemouth",
       "teamBadge": "https://crests.football-data.org/bournemouth.png",
       "goals": 6,
-      "assists": 4,
-      "penalties": 0
-    },
-    {
-      "name": "Marcus Tavernier",
-      "firstName": "Marcus",
-      "lastName": "Tavernier",
-      "nationality": "England",
-      "team": "Bournemouth",
-      "teamBadge": "https://crests.football-data.org/bournemouth.png",
-      "goals": 5,
-      "assists": 1,
+      "assists": 5,
       "penalties": 0
     },
     {
@@ -119,7 +119,7 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 26,
-      "played": 11
+      "played": 12
     },
     {
       "name": "Brentford",
@@ -140,10 +140,10 @@
       "played": 12
     },
     {
-      "name": "Liverpool",
-      "badge": "https://crests.football-data.org/64.png",
-      "goalsFor": 18,
-      "played": 11
+      "name": "Bournemouth",
+      "badge": "https://crests.football-data.org/bournemouth.png",
+      "goalsFor": 20,
+      "played": 12
     }
   ],
   "bestDefences": [
@@ -154,22 +154,22 @@
       "played": 11
     },
     {
-      "name": "Brighton",
-      "badge": "https://crests.football-data.org/397.png",
-      "goalsAgainst": 9,
-      "played": 11
-    },
-    {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 9,
       "played": 12
     },
     {
+      "name": "Brighton",
+      "badge": "https://crests.football-data.org/397.png",
+      "goalsAgainst": 10,
+      "played": 12
+    },
+    {
       "name": "Liverpool",
       "badge": "https://crests.football-data.org/64.png",
-      "goalsAgainst": 10,
-      "played": 11
+      "goalsAgainst": 11,
+      "played": 12
     },
     {
       "name": "Brentford",
@@ -182,8 +182,8 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalDifference": 17,
-      "played": 11
+      "goalDifference": 16,
+      "played": 12
     },
     {
       "name": "Brentford",
@@ -207,7 +207,7 @@
       "name": "Liverpool",
       "badge": "https://crests.football-data.org/64.png",
       "goalDifference": 8,
-      "played": 11
+      "played": 12
     }
   ],
   "manUnitedSummary": {
