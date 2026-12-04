@@ -1,39 +1,39 @@
 {
-  "updated": "2026-12-04T07:50:43.404594+00:00",
+  "updated": "2026-12-04T16:55:45.363010+00:00",
   "source": "Open-Meteo",
   "location": "Leeds",
   "latitude": 53.8008,
   "longitude": -1.5491,
   "current": {
-    "time": "2026-12-04T07:45",
-    "temperature": 7.0,
-    "feelsLike": 6.0,
-    "humidity": 100.0,
+    "time": "2026-12-04T16:45",
+    "temperature": 8.0,
+    "feelsLike": 7.0,
+    "humidity": 96.0,
     "precipitation": 0.0,
     "windSpeed": 2.0,
-    "windGusts": 4.0,
-    "weatherCode": 45,
-    "description": "Fog",
-    "icon": "🌫️"
+    "windGusts": 6.0,
+    "weatherCode": 0,
+    "description": "Clear sky",
+    "icon": "☀️"
   },
   "forecast": [
     {
       "date": "2026-12-04",
-      "description": "Fog",
-      "icon": "🌫️",
+      "description": "Overcast",
+      "icon": "☁️",
       "maxTemp": 9.0,
       "minTemp": 6.0,
-      "rainChance": 39.0,
+      "rainChance": 49.0,
       "sunrise": "2026-12-04T08:05",
       "sunset": "2026-12-04T15:47"
     },
     {
       "date": "2026-12-05",
-      "description": "Moderate drizzle",
+      "description": "Light drizzle",
       "icon": "🌦️",
-      "maxTemp": 10.0,
-      "minTemp": 7.0,
-      "rainChance": 35.0,
+      "maxTemp": 11.0,
+      "minTemp": 6.0,
+      "rainChance": 20.0,
       "sunrise": "2026-12-05T08:06",
       "sunset": "2026-12-05T15:46"
     },
@@ -42,8 +42,8 @@
       "description": "Overcast",
       "icon": "☁️",
       "maxTemp": 9.0,
-      "minTemp": 3.0,
-      "rainChance": 18.0,
+      "minTemp": 4.0,
+      "rainChance": 8.0,
       "sunrise": "2026-12-06T08:07",
       "sunset": "2026-12-06T15:46"
     }
