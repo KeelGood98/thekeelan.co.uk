@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:38:10.576926+00:00",
+  "updated": "2026-12-04T08:40:52.837776+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -8,7 +8,7 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "releaseDate": "2026-12-16",
       "rating": "0.0",
@@ -19,12 +19,12 @@
       "id": 1137888,
       "mediaType": "movie",
       "title": "The Man with the Bag",
-      "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
       "releaseDate": "2026-12-02",
-      "rating": "5.8",
-      "votes": 48,
+      "rating": "6.1",
+      "votes": 89,
       "url": "https://www.themoviedb.org/movie/1137888"
     },
     {
@@ -48,8 +48,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "releaseDate": "2026-10-14",
       "rating": "7.1",
-      "votes": 267,
+      "votes": 296,
       "url": "https://www.themoviedb.org/movie/1255833"
+    },
+    {
+      "id": 1153576,
+      "mediaType": "movie",
+      "title": "Street Fighter",
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "releaseDate": "2026-10-13",
+      "rating": "6.4",
+      "votes": 511,
+      "url": "https://www.themoviedb.org/movie/1153576"
     },
     {
       "id": 969681,
@@ -60,20 +72,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7297,
+      "votes": 7322,
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "id": 1153576,
+      "id": 1300968,
       "mediaType": "movie",
-      "title": "Street Fighter",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "releaseDate": "2026-10-13",
-      "rating": "6.5",
-      "votes": 492,
-      "url": "https://www.themoviedb.org/movie/1153576"
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "releaseDate": "2026-11-18",
+      "rating": "7.7",
+      "votes": 557,
+      "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
       "id": 1368337,
@@ -84,20 +96,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
       "releaseDate": "2026-07-15",
       "rating": "8.0",
-      "votes": 5754,
+      "votes": 5784,
       "url": "https://www.themoviedb.org/movie/1368337"
-    },
-    {
-      "id": 1300968,
-      "mediaType": "movie",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-      "releaseDate": "2026-11-18",
-      "rating": "7.6",
-      "votes": 539,
-      "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
       "id": 1400940,
@@ -108,20 +108,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "releaseDate": "2026-10-19",
       "rating": "7.5",
-      "votes": 556,
+      "votes": 587,
       "url": "https://www.themoviedb.org/movie/1400940"
     },
     {
-      "id": 1765072,
+      "id": 1480665,
       "mediaType": "movie",
-      "title": "You Can See Everything",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "releaseDate": "2026-10-16",
-      "rating": "8.4",
-      "votes": 356,
-      "url": "https://www.themoviedb.org/movie/1765072"
+      "title": "The Hunchback, Soul of Paris",
+      "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": "6.6",
+      "votes": 119,
+      "url": "https://www.themoviedb.org/movie/1480665"
     }
   ],
   "trendingTv": [
@@ -134,7 +134,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "releaseDate": "2026-11-24",
       "rating": "6.2",
-      "votes": 130,
+      "votes": 137,
       "url": "https://www.themoviedb.org/tv/171802"
     },
     {
@@ -145,21 +145,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
       "releaseDate": "2026-12-01",
-      "rating": "5.7",
-      "votes": 29,
+      "rating": "5.9",
+      "votes": 37,
       "url": "https://www.themoviedb.org/tv/294607"
-    },
-    {
-      "id": 288672,
-      "mediaType": "tv",
-      "title": "Pride and Prejudice",
-      "overview": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "poster": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "releaseDate": "2026-12-03",
-      "rating": "5.5",
-      "votes": 2,
-      "url": "https://www.themoviedb.org/tv/288672"
     },
     {
       "id": 84773,
@@ -170,8 +158,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
       "releaseDate": "2022-09-01",
       "rating": "7.2",
-      "votes": 4182,
+      "votes": 4185,
       "url": "https://www.themoviedb.org/tv/84773"
+    },
+    {
+      "id": 288672,
+      "mediaType": "tv",
+      "title": "Pride and Prejudice",
+      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "poster": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "releaseDate": "2026-12-03",
+      "rating": "5.3",
+      "votes": 10,
+      "url": "https://www.themoviedb.org/tv/288672"
     },
     {
       "id": 326247,
@@ -182,7 +182,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
       "releaseDate": "2026-11-26",
       "rating": "8.8",
-      "votes": 25,
+      "votes": 27,
       "url": "https://www.themoviedb.org/tv/326247"
     },
     {
@@ -194,32 +194,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "releaseDate": "2026-11-11",
       "rating": "8.0",
-      "votes": 182,
+      "votes": 184,
       "url": "https://www.themoviedb.org/tv/291507"
     },
     {
-      "id": 101352,
+      "id": 103540,
       "mediaType": "tv",
-      "title": "Panchayat",
-      "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
-      "poster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
-      "releaseDate": "2020-03-05",
-      "rating": "8.2",
-      "votes": 165,
-      "url": "https://www.themoviedb.org/tv/101352"
-    },
-    {
-      "id": 130853,
-      "mediaType": "tv",
-      "title": "Bad Monkey",
-      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "poster": "https://image.tmdb.org/t/p/w500/sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "releaseDate": "2024-08-13",
-      "rating": "7.2",
-      "votes": 248,
-      "url": "https://www.themoviedb.org/tv/130853"
+      "title": "Percy Jackson and the Olympians",
+      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "releaseDate": "2023-12-19",
+      "rating": "7.3",
+      "votes": 895,
+      "url": "https://www.themoviedb.org/tv/103540"
     },
     {
       "id": 259909,
@@ -230,8 +218,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "releaseDate": "2025-07-13",
       "rating": "8.5",
-      "votes": 796,
+      "votes": 798,
       "url": "https://www.themoviedb.org/tv/259909"
+    },
+    {
+      "id": 130853,
+      "mediaType": "tv",
+      "title": "Bad Monkey",
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "releaseDate": "2024-08-13",
+      "rating": "7.2",
+      "votes": 248,
+      "url": "https://www.themoviedb.org/tv/130853"
     },
     {
       "id": 244447,
@@ -252,7 +252,7 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "releaseDate": "2026-12-16",
       "rating": "0.0",
@@ -284,18 +284,6 @@
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
-      "id": 1284046,
-      "mediaType": "movie",
-      "title": "Onslaught",
-      "overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "releaseDate": "2026-12-11",
-      "rating": "5.8",
-      "votes": 181,
-      "url": "https://www.themoviedb.org/movie/1284046"
-    },
-    {
       "id": 1300926,
       "mediaType": "movie",
       "title": "The Angry Birds Movie 3",
@@ -306,6 +294,18 @@
       "rating": "0.0",
       "votes": 0,
       "url": "https://www.themoviedb.org/movie/1300926"
+    },
+    {
+      "id": 1284046,
+      "mediaType": "movie",
+      "title": "Onslaught",
+      "overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "releaseDate": "2026-12-11",
+      "rating": "5.7",
+      "votes": 183,
+      "url": "https://www.themoviedb.org/movie/1284046"
     },
     {
       "id": 1437981,
@@ -375,10 +375,10 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "releaseDate": "2026-11-18",
-      "rating": "7.6",
-      "votes": 537,
+      "rating": "7.7",
+      "votes": 555,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -390,20 +390,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.4",
-      "votes": 356,
+      "votes": 371,
       "url": "https://www.themoviedb.org/movie/1765072"
-    },
-    {
-      "id": 1458300,
-      "mediaType": "movie",
-      "title": "The Mosquito Bowl",
-      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "releaseDate": "2026-11-13",
-      "rating": "7.5",
-      "votes": 159,
-      "url": "https://www.themoviedb.org/movie/1458300"
     },
     {
       "id": 1538497,
@@ -414,7 +402,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
       "rating": "6.5",
-      "votes": 81,
+      "votes": 85,
       "url": "https://www.themoviedb.org/movie/1538497"
     },
     {
@@ -426,8 +414,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "releaseDate": "2026-11-20",
       "rating": "7.2",
-      "votes": 170,
+      "votes": 173,
       "url": "https://www.themoviedb.org/movie/1595124"
+    },
+    {
+      "id": 1458300,
+      "mediaType": "movie",
+      "title": "The Mosquito Bowl",
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "releaseDate": "2026-11-13",
+      "rating": "7.5",
+      "votes": 169,
+      "url": "https://www.themoviedb.org/movie/1458300"
     },
     {
       "id": 1562642,
@@ -438,20 +438,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
       "releaseDate": "2026-11-27",
       "rating": "8.5",
-      "votes": 44,
+      "votes": 46,
       "url": "https://www.themoviedb.org/movie/1562642"
-    },
-    {
-      "id": 1195803,
-      "mediaType": "movie",
-      "title": "Wicker",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "releaseDate": "2026-10-30",
-      "rating": "7.6",
-      "votes": 106,
-      "url": "https://www.themoviedb.org/movie/1195803"
     },
     {
       "id": 656908,
@@ -466,6 +454,18 @@
       "url": "https://www.themoviedb.org/movie/656908"
     },
     {
+      "id": 1195803,
+      "mediaType": "movie",
+      "title": "Wicker",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "releaseDate": "2026-10-30",
+      "rating": "7.5",
+      "votes": 112,
+      "url": "https://www.themoviedb.org/movie/1195803"
+    },
+    {
       "id": 1400336,
       "mediaType": "movie",
       "title": "Focker In-Law",
@@ -474,20 +474,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "releaseDate": "2026-11-25",
       "rating": "7.2",
-      "votes": 80,
+      "votes": 85,
       "url": "https://www.themoviedb.org/movie/1400336"
     },
     {
-      "id": 1567605,
+      "id": 1381071,
       "mediaType": "movie",
-      "title": "Ebenezer",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "releaseDate": "2026-11-13",
-      "rating": "7.5",
-      "votes": 246,
-      "url": "https://www.themoviedb.org/movie/1567605"
+      "title": "Godzilla Minus Zero",
+      "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "poster": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "releaseDate": "2026-11-05",
+      "rating": "7.6",
+      "votes": 337,
+      "url": "https://www.themoviedb.org/movie/1381071"
     }
   ],
   "links": [
