@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:40:52.837776+00:00",
+  "updated": "2026-12-04T17:25:35.397088+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -8,7 +8,7 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "releaseDate": "2026-12-16",
       "rating": "0.0",
@@ -23,9 +23,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
       "releaseDate": "2026-12-02",
-      "rating": "6.1",
-      "votes": 89,
+      "rating": "6.2",
+      "votes": 101,
       "url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
+      "id": 1379537,
+      "mediaType": "movie",
+      "title": "The Gallerist",
+      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "poster": "https://image.tmdb.org/t/p/w500/8NmtlvFCpnk4OrTYh5ooaQcgfOu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "releaseDate": "2026-12-04",
+      "rating": "6.2",
+      "votes": 11,
+      "url": "https://www.themoviedb.org/movie/1379537"
     },
     {
       "id": 1170608,
@@ -48,20 +60,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "releaseDate": "2026-10-14",
       "rating": "7.1",
-      "votes": 296,
+      "votes": 303,
       "url": "https://www.themoviedb.org/movie/1255833"
-    },
-    {
-      "id": 1153576,
-      "mediaType": "movie",
-      "title": "Street Fighter",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "releaseDate": "2026-10-13",
-      "rating": "6.4",
-      "votes": 511,
-      "url": "https://www.themoviedb.org/movie/1153576"
     },
     {
       "id": 969681,
@@ -72,8 +72,32 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7322,
+      "votes": 7328,
       "url": "https://www.themoviedb.org/movie/969681"
+    },
+    {
+      "id": 1153576,
+      "mediaType": "movie",
+      "title": "Street Fighter",
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "releaseDate": "2026-10-13",
+      "rating": "6.4",
+      "votes": 512,
+      "url": "https://www.themoviedb.org/movie/1153576"
+    },
+    {
+      "id": 1400940,
+      "mediaType": "movie",
+      "title": "Clayface",
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "releaseDate": "2026-10-19",
+      "rating": "7.5",
+      "votes": 590,
+      "url": "https://www.themoviedb.org/movie/1400940"
     },
     {
       "id": 1300968,
@@ -81,10 +105,10 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.7",
-      "votes": 557,
+      "votes": 558,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -96,32 +120,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
       "releaseDate": "2026-07-15",
       "rating": "8.0",
-      "votes": 5784,
+      "votes": 5787,
       "url": "https://www.themoviedb.org/movie/1368337"
-    },
-    {
-      "id": 1400940,
-      "mediaType": "movie",
-      "title": "Clayface",
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "releaseDate": "2026-10-19",
-      "rating": "7.5",
-      "votes": 587,
-      "url": "https://www.themoviedb.org/movie/1400940"
-    },
-    {
-      "id": 1480665,
-      "mediaType": "movie",
-      "title": "The Hunchback, Soul of Paris",
-      "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": "6.6",
-      "votes": 119,
-      "url": "https://www.themoviedb.org/movie/1480665"
     }
   ],
   "trendingTv": [
@@ -134,8 +134,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "releaseDate": "2026-11-24",
       "rating": "6.2",
-      "votes": 137,
+      "votes": 138,
       "url": "https://www.themoviedb.org/tv/171802"
+    },
+    {
+      "id": 259909,
+      "mediaType": "tv",
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "releaseDate": "2025-07-13",
+      "rating": "8.5",
+      "votes": 799,
+      "url": "https://www.themoviedb.org/tv/259909"
     },
     {
       "id": 294607,
@@ -150,18 +162,6 @@
       "url": "https://www.themoviedb.org/tv/294607"
     },
     {
-      "id": 84773,
-      "mediaType": "tv",
-      "title": "The Lord of the Rings: The Rings of Power",
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "releaseDate": "2022-09-01",
-      "rating": "7.2",
-      "votes": 4185,
-      "url": "https://www.themoviedb.org/tv/84773"
-    },
-    {
       "id": 288672,
       "mediaType": "tv",
       "title": "Pride and Prejudice",
@@ -174,28 +174,28 @@
       "url": "https://www.themoviedb.org/tv/288672"
     },
     {
-      "id": 326247,
+      "id": 84773,
       "mediaType": "tv",
-      "title": "Fool Night",
-      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "releaseDate": "2026-11-26",
-      "rating": "8.8",
-      "votes": 27,
-      "url": "https://www.themoviedb.org/tv/326247"
+      "title": "The Lord of the Rings: The Rings of Power",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseDate": "2022-09-01",
+      "rating": "7.2",
+      "votes": 4189,
+      "url": "https://www.themoviedb.org/tv/84773"
     },
     {
-      "id": 291507,
+      "id": 45790,
       "mediaType": "tv",
-      "title": "The Body",
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "releaseDate": "2026-11-11",
-      "rating": "8.0",
-      "votes": 184,
-      "url": "https://www.themoviedb.org/tv/291507"
+      "title": "JoJo's Bizarre Adventure",
+      "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
+      "poster": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+      "releaseDate": "2012-10-06",
+      "rating": "8.6",
+      "votes": 1722,
+      "url": "https://www.themoviedb.org/tv/45790"
     },
     {
       "id": 103540,
@@ -210,40 +210,40 @@
       "url": "https://www.themoviedb.org/tv/103540"
     },
     {
-      "id": 259909,
+      "id": 291507,
       "mediaType": "tv",
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "releaseDate": "2025-07-13",
-      "rating": "8.5",
-      "votes": 798,
-      "url": "https://www.themoviedb.org/tv/259909"
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "releaseDate": "2026-11-11",
+      "rating": "8.1",
+      "votes": 188,
+      "url": "https://www.themoviedb.org/tv/291507"
     },
     {
-      "id": 130853,
+      "id": 157061,
       "mediaType": "tv",
-      "title": "Bad Monkey",
-      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "releaseDate": "2024-08-13",
+      "title": "The Devil's Hour",
+      "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "releaseDate": "2022-10-28",
       "rating": "7.2",
-      "votes": 248,
-      "url": "https://www.themoviedb.org/tv/130853"
+      "votes": 350,
+      "url": "https://www.themoviedb.org/tv/157061"
     },
     {
-      "id": 244447,
+      "id": 153312,
       "mediaType": "tv",
-      "title": "The Hunting Wives",
-      "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "poster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "releaseDate": "2025-07-21",
-      "rating": "6.9",
-      "votes": 131,
-      "url": "https://www.themoviedb.org/tv/244447"
+      "title": "Tulsa King",
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "releaseDate": "2022-11-13",
+      "rating": "8.3",
+      "votes": 2991,
+      "url": "https://www.themoviedb.org/tv/153312"
     }
   ],
   "upcomingMovies": [
@@ -375,10 +375,10 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.7",
-      "votes": 555,
+      "votes": 558,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -390,7 +390,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.4",
-      "votes": 371,
+      "votes": 372,
       "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
@@ -402,7 +402,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
       "rating": "6.5",
-      "votes": 85,
+      "votes": 86,
       "url": "https://www.themoviedb.org/movie/1538497"
     },
     {
@@ -414,7 +414,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "releaseDate": "2026-11-20",
       "rating": "7.2",
-      "votes": 173,
+      "votes": 175,
       "url": "https://www.themoviedb.org/movie/1595124"
     },
     {
@@ -426,7 +426,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "releaseDate": "2026-11-13",
       "rating": "7.5",
-      "votes": 169,
+      "votes": 173,
       "url": "https://www.themoviedb.org/movie/1458300"
     },
     {
@@ -438,8 +438,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
       "releaseDate": "2026-11-27",
       "rating": "8.5",
-      "votes": 46,
+      "votes": 47,
       "url": "https://www.themoviedb.org/movie/1562642"
+    },
+    {
+      "id": 1195803,
+      "mediaType": "movie",
+      "title": "Wicker",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "releaseDate": "2026-10-30",
+      "rating": "7.5",
+      "votes": 116,
+      "url": "https://www.themoviedb.org/movie/1195803"
     },
     {
       "id": 656908,
@@ -452,18 +464,6 @@
       "rating": "7.4",
       "votes": 81,
       "url": "https://www.themoviedb.org/movie/656908"
-    },
-    {
-      "id": 1195803,
-      "mediaType": "movie",
-      "title": "Wicker",
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "releaseDate": "2026-10-30",
-      "rating": "7.5",
-      "votes": 112,
-      "url": "https://www.themoviedb.org/movie/1195803"
     },
     {
       "id": 1400336,
