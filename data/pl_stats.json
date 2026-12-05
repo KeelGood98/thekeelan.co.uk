@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:39:54.171369+00:00",
+  "updated": "2026-12-05T15:42:56.495703+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -46,6 +46,17 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "firstName": "Dominic",
+      "lastName": "Calvert-Lewin",
+      "nationality": "England",
+      "team": "Leeds United",
+      "teamBadge": "https://crests.football-data.org/341.png",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1
     },
     {
       "name": "Harvey Barnes",
@@ -101,20 +112,15 @@
       "goals": 5,
       "assists": 3,
       "penalties": 0
-    },
-    {
-      "name": "Morgan Rogers",
-      "firstName": "Morgan",
-      "lastName": "Rogers",
-      "nationality": "England",
-      "team": "Chelsea",
-      "teamBadge": "https://crests.football-data.org/61.png",
-      "goals": 5,
-      "assists": 2,
-      "penalties": 0
     }
   ],
   "bestAttacks": [
+    {
+      "name": "Chelsea",
+      "badge": "https://crests.football-data.org/61.png",
+      "goalsFor": 27,
+      "played": 14
+    },
     {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
@@ -134,16 +140,10 @@
       "played": 13
     },
     {
-      "name": "Chelsea",
-      "badge": "https://crests.football-data.org/61.png",
-      "goalsFor": 24,
-      "played": 13
-    },
-    {
       "name": "Liverpool",
       "badge": "https://crests.football-data.org/64.png",
       "goalsFor": 21,
-      "played": 13
+      "played": 14
     }
   ],
   "bestDefences": [
@@ -163,17 +163,17 @@
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 11,
-      "played": 13
-    },
-    {
-      "name": "Liverpool",
-      "badge": "https://crests.football-data.org/64.png",
-      "goalsAgainst": 12,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
+      "goalsAgainst": 12,
+      "played": 13
+    },
+    {
+      "name": "Tottenham",
+      "badge": "https://crests.football-data.org/73.png",
       "goalsAgainst": 12,
       "played": 13
     }
@@ -204,24 +204,24 @@
       "played": 13
     },
     {
-      "name": "Liverpool",
-      "badge": "https://crests.football-data.org/64.png",
-      "goalDifference": 9,
-      "played": 13
+      "name": "Leeds United",
+      "badge": "https://crests.football-data.org/341.png",
+      "goalDifference": 7,
+      "played": 14
     }
   ],
   "manUnitedSummary": {
-    "position": 19,
+    "position": 20,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 13,
+    "played": 14,
     "won": 1,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 7,
     "goalsFor": 15,
     "goalsAgainst": 29,
     "goalDifference": -14,
-    "points": 8
+    "points": 9
   }
 }
