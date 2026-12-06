@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:10:15.550059+00:00",
+  "updated": "2026-12-06T15:44:27.069900+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -13,6 +13,17 @@
       "goals": 12,
       "assists": 0,
       "penalties": 1
+    },
+    {
+      "name": "Thierno Barry",
+      "firstName": "Thierno",
+      "lastName": "Barry",
+      "nationality": "France",
+      "team": "Everton",
+      "teamBadge": "https://crests.football-data.org/62.png",
+      "goals": 7,
+      "assists": 2,
+      "penalties": 0
     },
     {
       "name": "Alexander Isak",
@@ -35,17 +46,6 @@
       "goals": 7,
       "assists": 2,
       "penalties": 1
-    },
-    {
-      "name": "Thierno Barry",
-      "firstName": "Thierno",
-      "lastName": "Barry",
-      "nationality": "France",
-      "team": "Everton",
-      "teamBadge": "https://crests.football-data.org/62.png",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 0
     },
     {
       "name": "Marcus Tavernier",
@@ -211,7 +211,7 @@
     }
   ],
   "manUnitedSummary": {
-    "position": 18,
+    "position": 19,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
