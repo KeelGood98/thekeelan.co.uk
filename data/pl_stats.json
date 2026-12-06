@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:42:56.495703+00:00",
+  "updated": "2026-12-06T00:10:15.550059+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -10,9 +10,9 @@
       "nationality": "Norway",
       "team": "Manchester City",
       "teamBadge": "https://crests.football-data.org/65.png",
-      "goals": 11,
+      "goals": 12,
       "assists": 0,
-      "penalties": 0
+      "penalties": 1
     },
     {
       "name": "Alexander Isak",
@@ -24,6 +24,17 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "firstName": "Dominic",
+      "lastName": "Calvert-Lewin",
+      "nationality": "England",
+      "team": "Leeds United",
+      "teamBadge": "https://crests.football-data.org/341.png",
+      "goals": 7,
+      "assists": 2,
+      "penalties": 1
     },
     {
       "name": "Thierno Barry",
@@ -46,17 +57,6 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "firstName": "Dominic",
-      "lastName": "Calvert-Lewin",
-      "nationality": "England",
-      "team": "Leeds United",
-      "teamBadge": "https://crests.football-data.org/341.png",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 1
     },
     {
       "name": "Harvey Barnes",
@@ -116,28 +116,28 @@
   ],
   "bestAttacks": [
     {
+      "name": "Manchester City",
+      "badge": "https://crests.football-data.org/65.png",
+      "goalsFor": 27,
+      "played": 14
+    },
+    {
       "name": "Chelsea",
       "badge": "https://crests.football-data.org/61.png",
       "goalsFor": 27,
       "played": 14
     },
     {
-      "name": "Manchester City",
-      "badge": "https://crests.football-data.org/65.png",
-      "goalsFor": 26,
-      "played": 13
-    },
-    {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 26,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalsFor": 25,
-      "played": 13
+      "goalsFor": 26,
+      "played": 14
     },
     {
       "name": "Liverpool",
@@ -157,25 +157,25 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsAgainst": 10,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
-      "goalsAgainst": 11,
-      "played": 14
-    },
-    {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
       "goalsAgainst": 12,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Tottenham",
       "badge": "https://crests.football-data.org/73.png",
       "goalsAgainst": 12,
       "played": 13
+    },
+    {
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalsAgainst": 13,
+      "played": 14
     }
   ],
   "goalDifferenceLeaders": [
@@ -183,13 +183,13 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalDifference": 16,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalDifference": 13,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Arsenal",
@@ -201,7 +201,7 @@
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
       "goalDifference": 10,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Leeds United",
@@ -211,17 +211,17 @@
     }
   ],
   "manUnitedSummary": {
-    "position": 20,
+    "position": 18,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
     "played": 14,
-    "won": 1,
-    "drawn": 6,
+    "won": 2,
+    "drawn": 5,
     "lost": 7,
-    "goalsFor": 15,
-    "goalsAgainst": 29,
-    "goalDifference": -14,
-    "points": 9
+    "goalsFor": 18,
+    "goalsAgainst": 30,
+    "goalDifference": -12,
+    "points": 11
   }
 }
