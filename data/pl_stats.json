@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:44:27.069900+00:00",
+  "updated": "2026-12-07T00:19:21.724995+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -140,23 +140,23 @@
       "played": 14
     },
     {
-      "name": "Liverpool",
-      "badge": "https://crests.football-data.org/64.png",
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
       "goalsFor": 21,
       "played": 14
     }
   ],
   "bestDefences": [
     {
-      "name": "Arsenal",
-      "badge": "https://crests.football-data.org/57.png",
-      "goalsAgainst": 10,
-      "played": 13
-    },
-    {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsAgainst": 10,
+      "played": 14
+    },
+    {
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
+      "goalsAgainst": 11,
       "played": 14
     },
     {
@@ -166,14 +166,14 @@
       "played": 14
     },
     {
-      "name": "Tottenham",
-      "badge": "https://crests.football-data.org/73.png",
-      "goalsAgainst": 12,
-      "played": 13
-    },
-    {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
+      "goalsAgainst": 13,
+      "played": 14
+    },
+    {
+      "name": "Tottenham",
+      "badge": "https://crests.football-data.org/73.png",
       "goalsAgainst": 13,
       "played": 14
     }
@@ -195,7 +195,7 @@
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
       "goalDifference": 10,
-      "played": 13
+      "played": 14
     },
     {
       "name": "Manchester City",
