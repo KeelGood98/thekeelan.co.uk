@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:41:27.257452+00:00",
+  "updated": "2026-12-11T01:59:12.100048+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -9,23 +9,11 @@
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-      "releaseDate": "2026-12-16",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "releaseDate": "2026-12-15",
       "rating": "0.0",
       "votes": 0,
       "url": "https://www.themoviedb.org/movie/1003596"
-    },
-    {
-      "id": 1170608,
-      "mediaType": "movie",
-      "title": "Dune: Part Three",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "releaseDate": "2026-12-15",
-      "rating": "7.3",
-      "votes": 3,
-      "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
       "id": 1400940,
@@ -36,20 +24,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "releaseDate": "2026-10-19",
       "rating": "7.7",
-      "votes": 877,
+      "votes": 906,
       "url": "https://www.themoviedb.org/movie/1400940"
     },
     {
-      "id": 1437511,
+      "id": 1170608,
       "mediaType": "movie",
-      "title": "How to Rob a Bank",
-      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "releaseDate": "2026-11-10",
-      "rating": "6.4",
-      "votes": 117,
-      "url": "https://www.themoviedb.org/movie/1437511"
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "releaseDate": "2026-12-15",
+      "rating": "5.4",
+      "votes": 16,
+      "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
       "id": 791523,
@@ -60,7 +48,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
       "releaseDate": "2026-10-22",
       "rating": "8.3",
-      "votes": 382,
+      "votes": 392,
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
@@ -72,8 +60,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "releaseDate": "2026-12-02",
       "rating": "6.5",
-      "votes": 286,
+      "votes": 302,
       "url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
+      "id": 1437511,
+      "mediaType": "movie",
+      "title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "releaseDate": "2026-11-10",
+      "rating": "6.4",
+      "votes": 143,
+      "url": "https://www.themoviedb.org/movie/1437511"
     },
     {
       "id": 1368337,
@@ -84,7 +84,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "releaseDate": "2026-07-15",
       "rating": "8.0",
-      "votes": 5929,
+      "votes": 5957,
       "url": "https://www.themoviedb.org/movie/1368337"
     },
     {
@@ -93,23 +93,11 @@
       "title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7480,
+      "votes": 7500,
       "url": "https://www.themoviedb.org/movie/969681"
-    },
-    {
-      "id": 1401586,
-      "mediaType": "movie",
-      "title": "Sonic the Hedgehog 4",
-      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
-      "poster": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/hG48hKhyWiTCCgrJqf1YMre2k6j.jpg",
-      "releaseDate": "2027-03-11",
-      "rating": "0.0",
-      "votes": 0,
-      "url": "https://www.themoviedb.org/movie/1401586"
     },
     {
       "id": 1379537,
@@ -117,38 +105,26 @@
       "title": "The Gallerist",
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "releaseDate": "2026-12-04",
       "rating": "6.1",
-      "votes": 83,
+      "votes": 87,
       "url": "https://www.themoviedb.org/movie/1379537"
+    },
+    {
+      "id": 1765072,
+      "mediaType": "movie",
+      "title": "You Can See Everything",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "releaseDate": "2026-10-16",
+      "rating": "8.3",
+      "votes": 484,
+      "url": "https://www.themoviedb.org/movie/1765072"
     }
   ],
   "trendingTv": [
-    {
-      "id": 294607,
-      "mediaType": "tv",
-      "title": "Trinity",
-      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "releaseDate": "2026-12-01",
-      "rating": "6.0",
-      "votes": 63,
-      "url": "https://www.themoviedb.org/tv/294607"
-    },
-    {
-      "id": 250670,
-      "mediaType": "tv",
-      "title": "Maxton Hall – The World Between Us",
-      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "releaseDate": "2024-05-09",
-      "rating": "8.3",
-      "votes": 694,
-      "url": "https://www.themoviedb.org/tv/250670"
-    },
     {
       "id": 64840,
       "mediaType": "tv",
@@ -158,7 +134,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
       "releaseDate": "2016-01-22",
       "rating": "8.1",
-      "votes": 215,
+      "votes": 216,
       "url": "https://www.themoviedb.org/tv/64840"
     },
     {
@@ -182,8 +158,56 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "releaseDate": "2021-08-31",
       "rating": "8.4",
-      "votes": 2369,
+      "votes": 2371,
       "url": "https://www.themoviedb.org/tv/107113"
+    },
+    {
+      "id": 294607,
+      "mediaType": "tv",
+      "title": "Trinity",
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "releaseDate": "2026-12-01",
+      "rating": "6.0",
+      "votes": 66,
+      "url": "https://www.themoviedb.org/tv/294607"
+    },
+    {
+      "id": 270596,
+      "mediaType": "tv",
+      "title": "The Murder of JonBenét Ramsey",
+      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "poster": "https://image.tmdb.org/t/p/w500/2vFM9CuJEyiytSS9ni8X5dqtBBL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
+      "releaseDate": "2026-12-10",
+      "rating": "8.7",
+      "votes": 3,
+      "url": "https://www.themoviedb.org/tv/270596"
+    },
+    {
+      "id": 259909,
+      "mediaType": "tv",
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "releaseDate": "2025-07-13",
+      "rating": "8.5",
+      "votes": 812,
+      "url": "https://www.themoviedb.org/tv/259909"
+    },
+    {
+      "id": 288672,
+      "mediaType": "tv",
+      "title": "Pride and Prejudice",
+      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "releaseDate": "2026-12-03",
+      "rating": "5.7",
+      "votes": 39,
+      "url": "https://www.themoviedb.org/tv/288672"
     },
     {
       "id": 171802,
@@ -194,44 +218,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "releaseDate": "2026-11-24",
       "rating": "6.3",
-      "votes": 170,
+      "votes": 174,
       "url": "https://www.themoviedb.org/tv/171802"
-    },
-    {
-      "id": 336108,
-      "mediaType": "tv",
-      "title": "Grifters",
-      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "releaseDate": "2026-12-09",
-      "rating": "0.0",
-      "votes": 0,
-      "url": "https://www.themoviedb.org/tv/336108"
-    },
-    {
-      "id": 224377,
-      "mediaType": "tv",
-      "title": "Harry Potter",
-      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-      "poster": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-      "releaseDate": "2026-12-25",
-      "rating": "0.0",
-      "votes": 0,
-      "url": "https://www.themoviedb.org/tv/224377"
-    },
-    {
-      "id": 84773,
-      "mediaType": "tv",
-      "title": "The Lord of the Rings: The Rings of Power",
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "releaseDate": "2022-09-01",
-      "rating": "7.2",
-      "votes": 4214,
-      "url": "https://www.themoviedb.org/tv/84773"
     },
     {
       "id": 291507,
@@ -242,8 +230,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "releaseDate": "2026-11-11",
       "rating": "8.0",
-      "votes": 216,
+      "votes": 218,
       "url": "https://www.themoviedb.org/tv/291507"
+    },
+    {
+      "id": 250670,
+      "mediaType": "tv",
+      "title": "Maxton Hall – The World Between Us",
+      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "releaseDate": "2024-05-09",
+      "rating": "8.3",
+      "votes": 695,
+      "url": "https://www.themoviedb.org/tv/250670"
     }
   ],
   "upcomingMovies": [
@@ -253,7 +253,7 @@
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "0.0",
       "votes": 0,
@@ -264,11 +264,11 @@
       "mediaType": "movie",
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "8.0",
-      "votes": 1,
+      "rating": "5.7",
+      "votes": 15,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -308,18 +308,6 @@
       "url": "https://www.themoviedb.org/movie/1421903"
     },
     {
-      "id": 1381273,
-      "mediaType": "movie",
-      "title": "Paper Tiger",
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "releaseDate": "2027-01-01",
-      "rating": "6.9",
-      "votes": 72,
-      "url": "https://www.themoviedb.org/movie/1381273"
-    },
-    {
       "id": 1408207,
       "mediaType": "movie",
       "title": "Zero A.D.: The Birth of Christ",
@@ -327,9 +315,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
       "releaseDate": "2027-01-01",
-      "rating": "9.3",
-      "votes": 3,
+      "rating": "8.8",
+      "votes": 5,
       "url": "https://www.themoviedb.org/movie/1408207"
+    },
+    {
+      "id": 1381273,
+      "mediaType": "movie",
+      "title": "Paper Tiger",
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "releaseDate": "2027-01-01",
+      "rating": "7.0",
+      "votes": 80,
+      "url": "https://www.themoviedb.org/movie/1381273"
     },
     {
       "id": 1145110,
@@ -364,7 +364,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
       "releaseDate": "2026-12-25",
       "rating": "7.2",
-      "votes": 71,
+      "votes": 72,
       "url": "https://www.themoviedb.org/movie/1154730"
     }
   ],
@@ -387,7 +387,7 @@
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "0.0",
       "votes": 0,
@@ -402,7 +402,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 652,
+      "votes": 661,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -413,20 +413,32 @@
       "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseDate": "2026-11-06",
-      "rating": "7.8",
-      "votes": 37,
+      "rating": "7.6",
+      "votes": 40,
       "url": "https://www.themoviedb.org/movie/1402181"
+    },
+    {
+      "id": 1437511,
+      "mediaType": "movie",
+      "title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "releaseDate": "2026-11-13",
+      "rating": "6.4",
+      "votes": 138,
+      "url": "https://www.themoviedb.org/movie/1437511"
     },
     {
       "id": 1170608,
       "mediaType": "movie",
       "title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "7.3",
-      "votes": 3,
+      "rating": "5.7",
+      "votes": 15,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -438,20 +450,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.3",
-      "votes": 470,
+      "votes": 482,
       "url": "https://www.themoviedb.org/movie/1765072"
-    },
-    {
-      "id": 1437511,
-      "mediaType": "movie",
-      "title": "How to Rob a Bank",
-      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "releaseDate": "2026-11-13",
-      "rating": "6.4",
-      "votes": 118,
-      "url": "https://www.themoviedb.org/movie/1437511"
     },
     {
       "id": 1538497,
@@ -462,8 +462,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
       "rating": "6.4",
-      "votes": 106,
+      "votes": 109,
       "url": "https://www.themoviedb.org/movie/1538497"
+    },
+    {
+      "id": 1562642,
+      "mediaType": "movie",
+      "title": "Ghost Soldier",
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": "8.5",
+      "votes": 51,
+      "url": "https://www.themoviedb.org/movie/1562642"
     },
     {
       "id": 1595124,
@@ -474,20 +486,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "releaseDate": "2026-11-20",
       "rating": "7.4",
-      "votes": 222,
+      "votes": 226,
       "url": "https://www.themoviedb.org/movie/1595124"
-    },
-    {
-      "id": 1562642,
-      "mediaType": "movie",
-      "title": "Ghost Soldier",
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": "8.6",
-      "votes": 50,
-      "url": "https://www.themoviedb.org/movie/1562642"
     }
   ],
   "links": [
