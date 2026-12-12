@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:39:07.105286+00:00",
+  "updated": "2026-12-12T22:19:40.680804+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -10,7 +10,7 @@
       "nationality": "Norway",
       "team": "Manchester City",
       "teamBadge": "https://crests.football-data.org/65.png",
-      "goals": 12,
+      "goals": 13,
       "assists": 0,
       "penalties": 1
     },
@@ -59,6 +59,17 @@
       "penalties": 0
     },
     {
+      "name": "Morgan Rogers",
+      "firstName": "Morgan",
+      "lastName": "Rogers",
+      "nationality": "England",
+      "team": "Chelsea",
+      "teamBadge": "https://crests.football-data.org/61.png",
+      "goals": 6,
+      "assists": 2,
+      "penalties": 0
+    },
+    {
       "name": "Harvey Barnes",
       "firstName": "Harvey",
       "lastName": "Barnes",
@@ -101,41 +112,30 @@
       "goals": 6,
       "assists": 3,
       "penalties": 2
-    },
-    {
-      "name": "João Pedro",
-      "firstName": "",
-      "lastName": "João Pedro",
-      "nationality": "Brazil",
-      "team": "Chelsea",
-      "teamBadge": "https://crests.football-data.org/61.png",
-      "goals": 5,
-      "assists": 3,
-      "penalties": 0
     }
   ],
   "bestAttacks": [
     {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
-      "goalsFor": 27,
-      "played": 14
+      "goalsFor": 30,
+      "played": 15
     },
     {
       "name": "Chelsea",
       "badge": "https://crests.football-data.org/61.png",
-      "goalsFor": 27,
-      "played": 14
-    },
-    {
-      "name": "Brighton",
-      "badge": "https://crests.football-data.org/397.png",
-      "goalsFor": 26,
-      "played": 14
+      "goalsFor": 30,
+      "played": 15
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
+      "goalsFor": 28,
+      "played": 15
+    },
+    {
+      "name": "Brighton",
+      "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 26,
       "played": 14
     },
@@ -163,13 +163,13 @@
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 12,
-      "played": 14
+      "played": 15
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalsAgainst": 13,
-      "played": 14
+      "played": 15
     },
     {
       "name": "Tottenham",
@@ -188,8 +188,8 @@
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalDifference": 13,
-      "played": 14
+      "goalDifference": 15,
+      "played": 15
     },
     {
       "name": "Arsenal",
@@ -201,13 +201,13 @@
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
       "goalDifference": 10,
-      "played": 14
+      "played": 15
     },
     {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalDifference": 7,
-      "played": 14
+      "played": 15
     }
   ],
   "manUnitedSummary": {
