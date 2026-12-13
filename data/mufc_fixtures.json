@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-12T22:19:35.480606+00:00",
+  "updated": "2026-12-13T21:47:56.842045+00:00",
   "source": "football-data.org",
   "team": "Manchester United",
   "nextMatch": {
-    "id": 560683,
-    "date": "Sun 13 Dec, 19:00",
-    "sortDate": "2026-12-13T19:00:00+00:00",
+    "id": 560699,
+    "date": "Sun 20 Dec, 16:30",
+    "sortDate": "2026-12-20T16:30:00+00:00",
     "competition": "Premier League",
-    "matchday": 15,
-    "home": "Crystal Palace",
+    "matchday": 16,
+    "home": "Arsenal",
     "away": "Manchester United",
     "score": "",
     "halfTimeScore": "",
@@ -20,22 +20,6 @@
   },
   "recentResults": [
     {
-      "id": 560626,
-      "date": "Sat 31 Oct, 12:30",
-      "sortDate": "2026-10-31T12:30:00+00:00",
-      "competition": "Premier League",
-      "matchday": 9,
-      "home": "Chelsea",
-      "away": "Manchester United",
-      "score": "2-0",
-      "halfTimeScore": "0-0",
-      "winner": "Chelsea",
-      "result": "L",
-      "venue": "TBC",
-      "channel": "",
-      "status": "FINISHED"
-    },
-    {
       "id": 560639,
       "date": "Sun 08 Nov, 16:30",
       "sortDate": "2026-11-08T16:30:00+00:00",
@@ -114,9 +98,7 @@
       "venue": "TBC",
       "channel": "",
       "status": "FINISHED"
-    }
-  ],
-  "upcomingFixtures": [
+    },
     {
       "id": 560683,
       "date": "Sun 13 Dec, 19:00",
@@ -125,14 +107,16 @@
       "matchday": 15,
       "home": "Crystal Palace",
       "away": "Manchester United",
-      "score": "",
-      "halfTimeScore": "",
-      "winner": "",
-      "result": "",
+      "score": "2-1",
+      "halfTimeScore": "1-0",
+      "winner": "Crystal Palace",
+      "result": "L",
       "venue": "TBC",
-      "channel": "TBC",
-      "status": "TIMED"
-    },
+      "channel": "",
+      "status": "FINISHED"
+    }
+  ],
+  "upcomingFixtures": [
     {
       "id": 560699,
       "date": "Sun 20 Dec, 16:30",
@@ -237,6 +221,22 @@
       "matchday": 22,
       "home": "Manchester United",
       "away": "Liverpool",
+      "score": "",
+      "halfTimeScore": "",
+      "winner": "",
+      "result": "",
+      "venue": "TBC",
+      "channel": "TBC",
+      "status": "TIMED"
+    },
+    {
+      "id": 560763,
+      "date": "Mon 01 Feb, 20:00",
+      "sortDate": "2027-02-01T20:00:00+00:00",
+      "competition": "Premier League",
+      "matchday": 23,
+      "home": "Brentford",
+      "away": "Manchester United",
       "score": "",
       "halfTimeScore": "",
       "winner": "",
@@ -248,22 +248,6 @@
   ],
   "fixtures": [
     {
-      "id": 560626,
-      "date": "Sat 31 Oct, 12:30",
-      "sortDate": "2026-10-31T12:30:00+00:00",
-      "competition": "Premier League",
-      "matchday": 9,
-      "home": "Chelsea",
-      "away": "Manchester United",
-      "score": "2-0",
-      "halfTimeScore": "0-0",
-      "winner": "Chelsea",
-      "result": "L",
-      "venue": "TBC",
-      "channel": "",
-      "status": "FINISHED"
-    },
-    {
       "id": 560639,
       "date": "Sun 08 Nov, 16:30",
       "sortDate": "2026-11-08T16:30:00+00:00",
@@ -351,13 +335,13 @@
       "matchday": 15,
       "home": "Crystal Palace",
       "away": "Manchester United",
-      "score": "",
-      "halfTimeScore": "",
-      "winner": "",
-      "result": "",
+      "score": "2-1",
+      "halfTimeScore": "1-0",
+      "winner": "Crystal Palace",
+      "result": "L",
       "venue": "TBC",
-      "channel": "TBC",
-      "status": "TIMED"
+      "channel": "",
+      "status": "FINISHED"
     },
     {
       "id": 560699,
@@ -463,6 +447,22 @@
       "matchday": 22,
       "home": "Manchester United",
       "away": "Liverpool",
+      "score": "",
+      "halfTimeScore": "",
+      "winner": "",
+      "result": "",
+      "venue": "TBC",
+      "channel": "TBC",
+      "status": "TIMED"
+    },
+    {
+      "id": 560763,
+      "date": "Mon 01 Feb, 20:00",
+      "sortDate": "2027-02-01T20:00:00+00:00",
+      "competition": "Premier League",
+      "matchday": 23,
+      "home": "Brentford",
+      "away": "Manchester United",
       "score": "",
       "halfTimeScore": "",
       "winner": "",
