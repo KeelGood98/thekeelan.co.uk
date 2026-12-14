@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:31:30.552954+00:00",
+  "updated": "2026-12-14T00:07:47.696845+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -11,8 +11,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "7.7",
-      "votes": 20,
+      "rating": "7.8",
+      "votes": 30,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -23,9 +23,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "5.2",
-      "votes": 26,
+      "rating": "5.7",
+      "votes": 29,
       "url": "https://www.themoviedb.org/movie/1170608"
+    },
+    {
+      "id": 1515392,
+      "mediaType": "movie",
+      "title": "Bad Day",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "releaseDate": "2026-12-11",
+      "rating": "6.2",
+      "votes": 104,
+      "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
       "id": 1400940,
@@ -36,20 +48,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-10-19",
       "rating": "7.7",
-      "votes": 978,
+      "votes": 1019,
       "url": "https://www.themoviedb.org/movie/1400940"
-    },
-    {
-      "id": 1515392,
-      "mediaType": "movie",
-      "title": "Bad Day",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "releaseDate": "2026-12-11",
-      "rating": "6.5",
-      "votes": 70,
-      "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
       "id": 791523,
@@ -57,23 +57,11 @@
       "title": "Wildwood",
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
       "releaseDate": "2026-10-22",
       "rating": "8.3",
-      "votes": 417,
+      "votes": 444,
       "url": "https://www.themoviedb.org/movie/791523"
-    },
-    {
-      "id": 1437511,
-      "mediaType": "movie",
-      "title": "How to Rob a Bank",
-      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "releaseDate": "2026-11-10",
-      "rating": "6.5",
-      "votes": 183,
-      "url": "https://www.themoviedb.org/movie/1437511"
     },
     {
       "id": 969681,
@@ -84,20 +72,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7532,
+      "votes": 7565,
       "url": "https://www.themoviedb.org/movie/969681"
-    },
-    {
-      "id": 1368337,
-      "mediaType": "movie",
-      "title": "The Odyssey",
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
-      "releaseDate": "2026-07-15",
-      "rating": "8.0",
-      "votes": 6011,
-      "url": "https://www.themoviedb.org/movie/1368337"
     },
     {
       "id": 1623160,
@@ -107,21 +83,45 @@
       "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "releaseDate": "2026-12-11",
-      "rating": "8.4",
-      "votes": 42,
+      "rating": "8.0",
+      "votes": 88,
       "url": "https://www.themoviedb.org/movie/1623160"
     },
     {
-      "id": 1137888,
+      "id": 1437511,
       "mediaType": "movie",
-      "title": "The Man with the Bag",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "releaseDate": "2026-12-02",
-      "rating": "6.5",
-      "votes": 339,
-      "url": "https://www.themoviedb.org/movie/1137888"
+      "title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "releaseDate": "2026-11-10",
+      "rating": "6.6",
+      "votes": 204,
+      "url": "https://www.themoviedb.org/movie/1437511"
+    },
+    {
+      "id": 1368337,
+      "mediaType": "movie",
+      "title": "The Odyssey",
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "releaseDate": "2026-07-15",
+      "rating": "8.0",
+      "votes": 6041,
+      "url": "https://www.themoviedb.org/movie/1368337"
+    },
+    {
+      "id": 1389765,
+      "mediaType": "movie",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "releaseDate": "2026-12-14",
+      "rating": "8.3",
+      "votes": 11,
+      "url": "https://www.themoviedb.org/movie/1389765"
     }
   ],
   "trendingTv": [
@@ -134,8 +134,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "releaseDate": "2025-07-13",
       "rating": "8.5",
-      "votes": 819,
+      "votes": 820,
       "url": "https://www.themoviedb.org/tv/259909"
+    },
+    {
+      "id": 256726,
+      "mediaType": "tv",
+      "title": "Tantara",
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "releaseDate": "2026-12-11",
+      "rating": "7.0",
+      "votes": 7,
+      "url": "https://www.themoviedb.org/tv/256726"
     },
     {
       "id": 64840,
@@ -150,40 +162,16 @@
       "url": "https://www.themoviedb.org/tv/64840"
     },
     {
-      "id": 256726,
+      "id": 124364,
       "mediaType": "tv",
-      "title": "Tantara",
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "releaseDate": "2026-12-11",
-      "rating": "7.2",
-      "votes": 5,
-      "url": "https://www.themoviedb.org/tv/256726"
-    },
-    {
-      "id": 153312,
-      "mediaType": "tv",
-      "title": "Tulsa King",
-      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "releaseDate": "2022-11-13",
-      "rating": "8.3",
-      "votes": 3008,
-      "url": "https://www.themoviedb.org/tv/153312"
-    },
-    {
-      "id": 254630,
-      "mediaType": "tv",
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "releaseDate": "2026-11-12",
-      "rating": "6.1",
-      "votes": 51,
-      "url": "https://www.themoviedb.org/tv/254630"
+      "title": "FROM",
+      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "releaseDate": "2022-02-20",
+      "rating": "8.5",
+      "votes": 4527,
+      "url": "https://www.themoviedb.org/tv/124364"
     },
     {
       "id": 103540,
@@ -194,56 +182,68 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
       "releaseDate": "2023-12-19",
       "rating": "7.3",
-      "votes": 906,
+      "votes": 911,
       "url": "https://www.themoviedb.org/tv/103540"
     },
     {
-      "id": 258862,
+      "id": 84773,
       "mediaType": "tv",
-      "title": "Sacred Jewel",
-      "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-      "poster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-      "releaseDate": "2026-12-05",
-      "rating": "6.5",
-      "votes": 8,
-      "url": "https://www.themoviedb.org/tv/258862"
+      "title": "The Lord of the Rings: The Rings of Power",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseDate": "2022-09-01",
+      "rating": "7.2",
+      "votes": 4231,
+      "url": "https://www.themoviedb.org/tv/84773"
     },
     {
-      "id": 270596,
+      "id": 213375,
       "mediaType": "tv",
-      "title": "The Murder of JonBenét Ramsey",
-      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-      "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-      "releaseDate": "2026-12-10",
-      "rating": "7.4",
-      "votes": 10,
-      "url": "https://www.themoviedb.org/tv/270596"
+      "title": "VisionQuest",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+      "releaseDate": "2026-10-13",
+      "rating": "8.1",
+      "votes": 642,
+      "url": "https://www.themoviedb.org/tv/213375"
     },
     {
-      "id": 336108,
+      "id": 254630,
       "mediaType": "tv",
-      "title": "Grifters",
-      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "releaseDate": "2026-12-09",
-      "rating": "3.4",
-      "votes": 5,
-      "url": "https://www.themoviedb.org/tv/336108"
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "releaseDate": "2026-11-12",
+      "rating": "6.0",
+      "votes": 52,
+      "url": "https://www.themoviedb.org/tv/254630"
     },
     {
-      "id": 124364,
+      "id": 291507,
       "mediaType": "tv",
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "releaseDate": "2022-02-20",
-      "rating": "8.5",
-      "votes": 4525,
-      "url": "https://www.themoviedb.org/tv/124364"
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "releaseDate": "2026-11-11",
+      "rating": "8.0",
+      "votes": 229,
+      "url": "https://www.themoviedb.org/tv/291507"
+    },
+    {
+      "id": 153312,
+      "mediaType": "tv",
+      "title": "Tulsa King",
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "poster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "releaseDate": "2022-11-13",
+      "rating": "8.3",
+      "votes": 3009,
+      "url": "https://www.themoviedb.org/tv/153312"
     }
   ],
   "upcomingMovies": [
@@ -255,8 +255,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": "7.7",
-      "votes": 20,
+      "rating": "7.8",
+      "votes": 30,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -267,8 +267,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "5.1",
-      "votes": 24,
+      "rating": "5.7",
+      "votes": 29,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -279,8 +279,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
       "releaseDate": "2027-01-01",
-      "rating": "8.4",
-      "votes": 7,
+      "rating": "8.1",
+      "votes": 8,
       "url": "https://www.themoviedb.org/movie/1408207"
     },
     {
@@ -328,7 +328,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "releaseDate": "2027-01-01",
       "rating": "7.0",
-      "votes": 83,
+      "votes": 86,
       "url": "https://www.themoviedb.org/movie/1381273"
     },
     {
@@ -364,7 +364,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
       "releaseDate": "2026-12-25",
       "rating": "7.2",
-      "votes": 72,
+      "votes": 73,
       "url": "https://www.themoviedb.org/movie/1154730"
     }
   ],
@@ -377,8 +377,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": "7.7",
-      "votes": 20,
+      "rating": "8.0",
+      "votes": 28,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -402,8 +402,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 684,
+      "votes": 702,
       "url": "https://www.themoviedb.org/movie/1300968"
+    },
+    {
+      "id": 1170608,
+      "mediaType": "movie",
+      "title": "Dune: Part Three",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "releaseDate": "2026-12-15",
+      "rating": "5.7",
+      "votes": 29,
+      "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
       "id": 1402181,
@@ -414,20 +426,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "releaseDate": "2026-11-06",
       "rating": "7.6",
-      "votes": 42,
+      "votes": 43,
       "url": "https://www.themoviedb.org/movie/1402181"
-    },
-    {
-      "id": 1170608,
-      "mediaType": "movie",
-      "title": "Dune: Part Three",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "releaseDate": "2026-12-15",
-      "rating": "5.2",
-      "votes": 26,
-      "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
       "id": 1437511,
@@ -437,8 +437,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "releaseDate": "2026-11-13",
-      "rating": "6.5",
-      "votes": 181,
+      "rating": "6.6",
+      "votes": 199,
       "url": "https://www.themoviedb.org/movie/1437511"
     },
     {
@@ -450,7 +450,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.3",
-      "votes": 510,
+      "votes": 526,
       "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
@@ -459,7 +459,7 @@
       "title": "Ghost Soldier",
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseDate": "2026-11-27",
       "rating": "8.5",
       "votes": 53,
@@ -486,7 +486,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
       "releaseDate": "2026-11-13",
       "rating": "7.4",
-      "votes": 88,
+      "votes": 92,
       "url": "https://www.themoviedb.org/movie/656908"
     }
   ],
