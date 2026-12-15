@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:00:10.170162+00:00",
+  "updated": "2026-12-15T10:07:10.442952+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -59,6 +59,17 @@
       "penalties": 1
     },
     {
+      "name": "Oliver McBurnie",
+      "firstName": "Oliver",
+      "lastName": "McBurnie",
+      "nationality": "Scotland",
+      "team": "Hull City",
+      "teamBadge": "https://crests.football-data.org/322.png",
+      "goals": 7,
+      "assists": 3,
+      "penalties": 3
+    },
+    {
       "name": "Marcus Tavernier",
       "firstName": "Marcus",
       "lastName": "Tavernier",
@@ -100,17 +111,6 @@
       "teamBadge": "https://crests.football-data.org/58.png",
       "goals": 6,
       "assists": 0,
-      "penalties": 0
-    },
-    {
-      "name": "Evanilson",
-      "firstName": "",
-      "lastName": "Evanilson",
-      "nationality": "Brazil",
-      "team": "Bournemouth",
-      "teamBadge": "https://crests.football-data.org/bournemouth.png",
-      "goals": 6,
-      "assists": 5,
       "penalties": 0
     }
   ],
@@ -172,10 +172,10 @@
       "played": 15
     },
     {
-      "name": "Tottenham",
-      "badge": "https://crests.football-data.org/73.png",
-      "goalsAgainst": 13,
-      "played": 14
+      "name": "Hull City",
+      "badge": "https://crests.football-data.org/322.png",
+      "goalsAgainst": 14,
+      "played": 15
     }
   ],
   "goalDifferenceLeaders": [
@@ -204,8 +204,8 @@
       "played": 15
     },
     {
-      "name": "Leeds United",
-      "badge": "https://crests.football-data.org/341.png",
+      "name": "Hull City",
+      "badge": "https://crests.football-data.org/322.png",
       "goalDifference": 7,
       "played": 15
     }
