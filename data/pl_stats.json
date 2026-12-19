@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:21:54.636970+00:00",
+  "updated": "2026-12-19T21:25:19.331041+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -10,8 +10,19 @@
       "nationality": "Norway",
       "team": "Manchester City",
       "teamBadge": "https://crests.football-data.org/65.png",
-      "goals": 13,
+      "goals": 15,
       "assists": 0,
+      "penalties": 1
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "firstName": "Dominic",
+      "lastName": "Calvert-Lewin",
+      "nationality": "England",
+      "team": "Leeds United",
+      "teamBadge": "https://crests.football-data.org/341.png",
+      "goals": 9,
+      "assists": 2,
       "penalties": 1
     },
     {
@@ -24,6 +35,17 @@
       "goals": 9,
       "assists": 1,
       "penalties": 0
+    },
+    {
+      "name": "Harvey Barnes",
+      "firstName": "Harvey",
+      "lastName": "Barnes",
+      "nationality": "England",
+      "team": "Newcastle",
+      "teamBadge": "https://crests.football-data.org/67.png",
+      "goals": 8,
+      "assists": 3,
+      "penalties": 1
     },
     {
       "name": "Thierno Barry",
@@ -46,17 +68,6 @@
       "goals": 7,
       "assists": 0,
       "penalties": 0
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "firstName": "Dominic",
-      "lastName": "Calvert-Lewin",
-      "nationality": "England",
-      "team": "Leeds United",
-      "teamBadge": "https://crests.football-data.org/341.png",
-      "goals": 7,
-      "assists": 2,
-      "penalties": 1
     },
     {
       "name": "Oliver McBurnie",
@@ -92,17 +103,6 @@
       "penalties": 0
     },
     {
-      "name": "Harvey Barnes",
-      "firstName": "Harvey",
-      "lastName": "Barnes",
-      "nationality": "England",
-      "team": "Newcastle",
-      "teamBadge": "https://crests.football-data.org/67.png",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 1
-    },
-    {
       "name": "Alysson",
       "firstName": "",
       "lastName": "Alysson Edward",
@@ -118,8 +118,8 @@
     {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
-      "goalsFor": 30,
-      "played": 15
+      "goalsFor": 32,
+      "played": 16
     },
     {
       "name": "Chelsea",
@@ -128,14 +128,14 @@
       "played": 15
     },
     {
-      "name": "Brighton",
-      "badge": "https://crests.football-data.org/397.png",
-      "goalsFor": 28,
-      "played": 15
-    },
-    {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
+      "goalsFor": 29,
+      "played": 16
+    },
+    {
+      "name": "Brighton",
+      "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 28,
       "played": 15
     },
@@ -163,19 +163,19 @@
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 12,
-      "played": 15
+      "played": 16
     },
     {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
-      "goalsAgainst": 13,
-      "played": 15
+      "name": "Liverpool",
+      "badge": "https://crests.football-data.org/64.png",
+      "goalsAgainst": 16,
+      "played": 16
     },
     {
       "name": "Hull City",
       "badge": "https://crests.football-data.org/322.png",
-      "goalsAgainst": 14,
-      "played": 15
+      "goalsAgainst": 16,
+      "played": 16
     }
   ],
   "goalDifferenceLeaders": [
@@ -186,28 +186,28 @@
       "played": 15
     },
     {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
-      "goalDifference": 15,
-      "played": 15
-    },
-    {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
       "goalDifference": 13,
       "played": 15
     },
     {
-      "name": "Manchester City",
-      "badge": "https://crests.football-data.org/65.png",
-      "goalDifference": 10,
-      "played": 15
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalDifference": 12,
+      "played": 16
     },
     {
-      "name": "Hull City",
-      "badge": "https://crests.football-data.org/322.png",
-      "goalDifference": 7,
-      "played": 15
+      "name": "Manchester City",
+      "badge": "https://crests.football-data.org/65.png",
+      "goalDifference": 11,
+      "played": 16
+    },
+    {
+      "name": "Leeds United",
+      "badge": "https://crests.football-data.org/341.png",
+      "goalDifference": 10,
+      "played": 16
     }
   ],
   "manUnitedSummary": {
