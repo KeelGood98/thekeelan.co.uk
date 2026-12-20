@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:28:28.977471+00:00",
+  "updated": "2026-12-20T21:41:37.696006+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -70,6 +70,17 @@
       "penalties": 0
     },
     {
+      "name": "Bruno Fernandes",
+      "firstName": "",
+      "lastName": "Bruno Fernandes",
+      "nationality": "Portugal",
+      "team": "Manchester United",
+      "teamBadge": "https://crests.football-data.org/66.png",
+      "goals": 7,
+      "assists": 4,
+      "penalties": 3
+    },
+    {
       "name": "Oliver McBurnie",
       "firstName": "Oliver",
       "lastName": "McBurnie",
@@ -81,6 +92,17 @@
       "penalties": 3
     },
     {
+      "name": "Kai Havertz",
+      "firstName": "Kai",
+      "lastName": "Havertz",
+      "nationality": "Germany",
+      "team": "Arsenal",
+      "teamBadge": "https://crests.football-data.org/57.png",
+      "goals": 6,
+      "assists": 1,
+      "penalties": 1
+    },
+    {
       "name": "Marcus Tavernier",
       "firstName": "Marcus",
       "lastName": "Tavernier",
@@ -90,34 +112,18 @@
       "goals": 6,
       "assists": 1,
       "penalties": 0
-    },
-    {
-      "name": "Morgan Rogers",
-      "firstName": "Morgan",
-      "lastName": "Rogers",
-      "nationality": "England",
-      "team": "Chelsea",
-      "teamBadge": "https://crests.football-data.org/61.png",
-      "goals": 6,
-      "assists": 2,
-      "penalties": 0
-    },
-    {
-      "name": "Alysson",
-      "firstName": "",
-      "lastName": "Alysson Edward",
-      "nationality": "Brazil",
-      "team": "Aston Villa",
-      "teamBadge": "https://crests.football-data.org/58.png",
-      "goals": 6,
-      "assists": 0,
-      "penalties": 0
     }
   ],
   "bestAttacks": [
     {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
+      "goalsFor": 32,
+      "played": 16
+    },
+    {
+      "name": "Brighton",
+      "badge": "https://crests.football-data.org/397.png",
       "goalsFor": 32,
       "played": 16
     },
@@ -134,16 +140,10 @@
       "played": 16
     },
     {
-      "name": "Brighton",
-      "badge": "https://crests.football-data.org/397.png",
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
       "goalsFor": 28,
-      "played": 15
-    },
-    {
-      "name": "Aston Villa",
-      "badge": "https://crests.football-data.org/58.png",
-      "goalsFor": 27,
-      "played": 15
+      "played": 16
     }
   ],
   "bestDefences": [
@@ -151,18 +151,18 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsAgainst": 11,
-      "played": 15
-    },
-    {
-      "name": "Arsenal",
-      "badge": "https://crests.football-data.org/57.png",
-      "goalsAgainst": 12,
-      "played": 15
+      "played": 16
     },
     {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 12,
+      "played": 16
+    },
+    {
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
+      "goalsAgainst": 14,
       "played": 16
     },
     {
@@ -182,14 +182,14 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalDifference": 17,
-      "played": 15
+      "goalDifference": 21,
+      "played": 16
     },
     {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
-      "goalDifference": 13,
-      "played": 15
+      "goalDifference": 14,
+      "played": 16
     },
     {
       "name": "Brentford",
@@ -211,17 +211,17 @@
     }
   ],
   "manUnitedSummary": {
-    "position": 19,
+    "position": 20,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 15,
+    "played": 16,
     "won": 2,
     "drawn": 5,
-    "lost": 8,
-    "goalsFor": 19,
-    "goalsAgainst": 32,
-    "goalDifference": -13,
+    "lost": 9,
+    "goalsFor": 21,
+    "goalsAgainst": 35,
+    "goalDifference": -14,
     "points": 11
   }
 }
