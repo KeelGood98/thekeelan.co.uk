@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:37:09.374676+00:00",
+  "updated": "2026-12-22T00:42:59.428286+00:00",
   "source": "football-data.org",
   "teams": [
     {
@@ -88,6 +88,20 @@
     },
     {
       "position": 7,
+      "name": "Aston Villa",
+      "fullName": "Aston Villa FC",
+      "badge": "https://crests.football-data.org/58.png",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23,
+      "goalDifference": 6,
+      "points": 25
+    },
+    {
+      "position": 8,
       "name": "Newcastle",
       "fullName": "Newcastle United FC",
       "badge": "https://crests.football-data.org/67.png",
@@ -101,7 +115,7 @@
       "points": 25
     },
     {
-      "position": 8,
+      "position": 9,
       "name": "Hull City",
       "fullName": "Hull City AFC",
       "badge": "https://crests.football-data.org/322.png",
@@ -115,21 +129,21 @@
       "points": 24
     },
     {
-      "position": 9,
+      "position": 10,
       "name": "Chelsea",
       "fullName": "Chelsea FC",
       "badge": "https://crests.football-data.org/61.png",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "drawn": 2,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 30,
-      "goalsAgainst": 27,
-      "goalDifference": 3,
+      "goalsAgainst": 29,
+      "goalDifference": 1,
       "points": 23
     },
     {
-      "position": 10,
+      "position": 11,
       "name": "Bournemouth",
       "fullName": "AFC Bournemouth",
       "badge": "https://crests.football-data.org/bournemouth.png",
@@ -141,20 +155,6 @@
       "goalsAgainst": 22,
       "goalDifference": 0,
       "points": 23
-    },
-    {
-      "position": 11,
-      "name": "Aston Villa",
-      "fullName": "Aston Villa FC",
-      "badge": "https://crests.football-data.org/58.png",
-      "played": 15,
-      "won": 5,
-      "drawn": 7,
-      "lost": 3,
-      "goalsFor": 27,
-      "goalsAgainst": 23,
-      "goalDifference": 4,
-      "points": 22
     },
     {
       "position": 12,

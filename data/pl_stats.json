@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:37:13.129967+00:00",
+  "updated": "2026-12-22T00:43:00.507353+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -46,6 +46,17 @@
       "goals": 8,
       "assists": 3,
       "penalties": 1
+    },
+    {
+      "name": "Alysson",
+      "firstName": "",
+      "lastName": "Alysson Edward",
+      "nationality": "Brazil",
+      "team": "Aston Villa",
+      "teamBadge": "https://crests.football-data.org/58.png",
+      "goals": 8,
+      "assists": 0,
+      "penalties": 0
     },
     {
       "name": "Thierno Barry",
@@ -101,17 +112,6 @@
       "goals": 6,
       "assists": 1,
       "penalties": 1
-    },
-    {
-      "name": "Marcus Tavernier",
-      "firstName": "Marcus",
-      "lastName": "Tavernier",
-      "nationality": "England",
-      "team": "Bournemouth",
-      "teamBadge": "https://crests.football-data.org/bournemouth.png",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 0
     }
   ],
   "bestAttacks": [
@@ -131,7 +131,7 @@
       "name": "Chelsea",
       "badge": "https://crests.football-data.org/61.png",
       "goalsFor": 30,
-      "played": 15
+      "played": 16
     },
     {
       "name": "Brentford",
@@ -140,9 +140,9 @@
       "played": 16
     },
     {
-      "name": "Arsenal",
-      "badge": "https://crests.football-data.org/57.png",
-      "goalsFor": 28,
+      "name": "Aston Villa",
+      "badge": "https://crests.football-data.org/58.png",
+      "goalsFor": 29,
       "played": 16
     }
   ],
