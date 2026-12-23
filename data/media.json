@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:44:39.203084+00:00",
+  "updated": "2026-12-23T15:59:00.947077+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -8,11 +8,11 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.6",
-      "votes": 1133,
+      "votes": 1182,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -23,9 +23,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "7.4",
-      "votes": 603,
+      "rating": "7.5",
+      "votes": 634,
       "url": "https://www.themoviedb.org/movie/1170608"
+    },
+    {
+      "id": 1457866,
+      "mediaType": "movie",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "releaseDate": "2026-11-25",
+      "rating": "7.7",
+      "votes": 73,
+      "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 940009,
@@ -36,7 +48,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseDate": "2026-12-02",
       "rating": "7.8",
-      "votes": 252,
+      "votes": 278,
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
@@ -48,20 +60,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7817,
+      "votes": 7830,
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "id": 1423191,
+      "id": 1368337,
       "mediaType": "movie",
-      "title": "Resident Evil",
-      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "releaseDate": "2026-09-16",
-      "rating": "7.5",
-      "votes": 3070,
-      "url": "https://www.themoviedb.org/movie/1423191"
+      "title": "The Odyssey",
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "releaseDate": "2026-07-15",
+      "rating": "8.0",
+      "votes": 6268,
+      "url": "https://www.themoviedb.org/movie/1368337"
     },
     {
       "id": 1117898,
@@ -71,8 +83,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-10-31",
-      "rating": "6.9",
-      "votes": 75,
+      "rating": "7.0",
+      "votes": 77,
       "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
@@ -84,44 +96,32 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "releaseDate": "2026-11-06",
       "rating": "8.1",
-      "votes": 272,
+      "votes": 276,
       "url": "https://www.themoviedb.org/movie/1286656"
     },
     {
-      "id": 1623160,
+      "id": 1585239,
       "mediaType": "movie",
-      "title": "Proxies",
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "releaseDate": "2026-12-11",
-      "rating": "7.9",
-      "votes": 323,
-      "url": "https://www.themoviedb.org/movie/1623160"
-    },
-    {
-      "id": 1368337,
-      "mediaType": "movie",
-      "title": "The Odyssey",
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "releaseDate": "2026-07-15",
+      "title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+      "releaseDate": "2026-11-04",
       "rating": "8.0",
-      "votes": 6260,
-      "url": "https://www.themoviedb.org/movie/1368337"
+      "votes": 122,
+      "url": "https://www.themoviedb.org/movie/1585239"
     },
     {
-      "id": 1458099,
+      "id": 791523,
       "mediaType": "movie",
-      "title": "The Only Living Pickpocket in New York",
-      "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "releaseDate": "2026-10-16",
-      "rating": "7.1",
-      "votes": 119,
-      "url": "https://www.themoviedb.org/movie/1458099"
+      "title": "Wildwood",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "releaseDate": "2026-10-22",
+      "rating": "8.3",
+      "votes": 565,
+      "url": "https://www.themoviedb.org/movie/791523"
     }
   ],
   "trendingTv": [
@@ -134,7 +134,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
       "releaseDate": "2026-12-15",
       "rating": "8.9",
-      "votes": 45,
+      "votes": 46,
       "url": "https://www.themoviedb.org/tv/337372"
     },
     {
@@ -145,9 +145,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "releaseDate": "2026-12-18",
-      "rating": "8.1",
-      "votes": 16,
+      "rating": "8.4",
+      "votes": 19,
       "url": "https://www.themoviedb.org/tv/296244"
+    },
+    {
+      "id": 254630,
+      "mediaType": "tv",
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "releaseDate": "2026-11-12",
+      "rating": "6.1",
+      "votes": 58,
+      "url": "https://www.themoviedb.org/tv/254630"
     },
     {
       "id": 259909,
@@ -157,8 +169,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "releaseDate": "2025-07-13",
-      "rating": "8.5",
-      "votes": 842,
+      "rating": "8.6",
+      "votes": 844,
       "url": "https://www.themoviedb.org/tv/259909"
     },
     {
@@ -169,8 +181,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "releaseDate": "2026-12-25",
-      "rating": "6.2",
-      "votes": 8,
+      "rating": "6.6",
+      "votes": 9,
       "url": "https://www.themoviedb.org/tv/224377"
     },
     {
@@ -182,56 +194,32 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "releaseDate": "2022-11-13",
       "rating": "8.3",
-      "votes": 3031,
+      "votes": 3032,
       "url": "https://www.themoviedb.org/tv/153312"
     },
     {
-      "id": 254630,
+      "id": 292741,
       "mediaType": "tv",
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "releaseDate": "2026-11-12",
-      "rating": "6.1",
-      "votes": 57,
-      "url": "https://www.themoviedb.org/tv/254630"
+      "title": "Nocturne",
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "releaseDate": "2026-10-29",
+      "rating": "7.6",
+      "votes": 103,
+      "url": "https://www.themoviedb.org/tv/292741"
     },
     {
-      "id": 213375,
+      "id": 64840,
       "mediaType": "tv",
-      "title": "VisionQuest",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "releaseDate": "2026-10-13",
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "releaseDate": "2016-01-22",
       "rating": "8.1",
-      "votes": 680,
-      "url": "https://www.themoviedb.org/tv/213375"
-    },
-    {
-      "id": 291074,
-      "mediaType": "tv",
-      "title": "ted: the animated series",
-      "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-      "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
-      "releaseDate": "2026-12-17",
-      "rating": "6.4",
-      "votes": 7,
-      "url": "https://www.themoviedb.org/tv/291074"
-    },
-    {
-      "id": 124364,
-      "mediaType": "tv",
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "releaseDate": "2022-02-20",
-      "rating": "8.5",
-      "votes": 4560,
-      "url": "https://www.themoviedb.org/tv/124364"
+      "votes": 219,
+      "url": "https://www.themoviedb.org/tv/64840"
     },
     {
       "id": 284200,
@@ -241,9 +229,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
       "releaseDate": "2026-12-16",
-      "rating": "7.7",
+      "rating": "7.8",
       "votes": 6,
       "url": "https://www.themoviedb.org/tv/284200"
+    },
+    {
+      "id": 256726,
+      "mediaType": "tv",
+      "title": "Tantara",
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "releaseDate": "2026-12-11",
+      "rating": "7.8",
+      "votes": 20,
+      "url": "https://www.themoviedb.org/tv/256726"
     }
   ],
   "upcomingMovies": [
@@ -256,20 +256,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "releaseDate": "2027-01-01",
       "rating": "7.1",
-      "votes": 180,
+      "votes": 186,
       "url": "https://www.themoviedb.org/movie/1381273"
     },
     {
-      "id": 1260649,
+      "id": 1585239,
       "mediaType": "movie",
-      "title": "Jumanji: Open World",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "releaseDate": "2026-12-23",
-      "rating": "7.5",
-      "votes": 10,
-      "url": "https://www.themoviedb.org/movie/1260649"
+      "title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+      "releaseDate": "2027-01-08",
+      "rating": "8.0",
+      "votes": 121,
+      "url": "https://www.themoviedb.org/movie/1585239"
     },
     {
       "id": 1408207,
@@ -284,28 +284,28 @@
       "url": "https://www.themoviedb.org/movie/1408207"
     },
     {
-      "id": 1300926,
-      "mediaType": "movie",
-      "title": "The Angry Birds Movie 3",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "releaseDate": "2026-12-23",
-      "rating": "6.2",
-      "votes": 4,
-      "url": "https://www.themoviedb.org/movie/1300926"
-    },
-    {
       "id": 1421903,
       "mediaType": "movie",
       "title": "Werwulf",
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "poster": "https://image.tmdb.org/t/p/w500/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
       "releaseDate": "2027-01-01",
       "rating": "8.2",
       "votes": 5,
       "url": "https://www.themoviedb.org/movie/1421903"
+    },
+    {
+      "id": 1391239,
+      "mediaType": "movie",
+      "title": "The Debut",
+      "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": "6.5",
+      "votes": 13,
+      "url": "https://www.themoviedb.org/movie/1391239"
     },
     {
       "id": 1145110,
@@ -314,22 +314,22 @@
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "releaseDate": "2026-12-24",
+      "releaseDate": "2027-01-01",
       "rating": "0.0",
       "votes": 0,
       "url": "https://www.themoviedb.org/movie/1145110"
     },
     {
-      "id": 1585239,
+      "id": 1440769,
       "mediaType": "movie",
-      "title": "Club Kid",
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-      "releaseDate": "2027-01-08",
-      "rating": "8.0",
-      "votes": 114,
-      "url": "https://www.themoviedb.org/movie/1585239"
+      "title": "The Beekeeper 2",
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "poster": "https://image.tmdb.org/t/p/w500/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": "0.0",
+      "votes": 0,
+      "url": "https://www.themoviedb.org/movie/1440769"
     },
     {
       "id": 1532610,
@@ -337,35 +337,35 @@
       "title": "INK",
       "overview": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
       "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
       "releaseDate": "2027-01-08",
       "rating": "6.1",
       "votes": 12,
       "url": "https://www.themoviedb.org/movie/1532610"
     },
     {
-      "id": 1154730,
+      "id": 822653,
       "mediaType": "movie",
-      "title": "La Gradiva",
-      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "poster": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
-      "releaseDate": "2026-12-25",
-      "rating": "7.2",
-      "votes": 80,
-      "url": "https://www.themoviedb.org/movie/1154730"
+      "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "overview": "After the events of Rebellion, the world appears to be in balance—but that peace is fragile. As a new threat connected to Walpurgisnacht emerges, Homura Akemi is forced to face the consequences of her choices and question how far she is willing to go to protect Madoka.",
+      "poster": "https://image.tmdb.org/t/p/w500/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "releaseDate": "2027-01-16",
+      "rating": "7.8",
+      "votes": 14,
+      "url": "https://www.themoviedb.org/movie/822653"
     },
     {
-      "id": 1168719,
+      "id": 1096228,
       "mediaType": "movie",
-      "title": "Silent Friend",
-      "overview": "In the heart of a botanical garden in a medieval university town in Germany stands a majestic ginkgo tree. This silent witness has observed over a century the quiet rhythms of transformation across three human lives. At three distinct moments across the 20th and 21st centuries, these people — each carrying their own questions and inner struggles — inevitably find themselves drawn into the presence of this tree, full of mystery and meaning.",
-      "poster": "https://image.tmdb.org/t/p/w500/mZjkRpTFfcdsTmtIAzKVM87I94R.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/iOIc1rD53iF5D5y5pVGEs8uUTVc.jpg",
-      "releaseDate": "2027-01-08",
-      "rating": "7.2",
-      "votes": 71,
-      "url": "https://www.themoviedb.org/movie/1168719"
+      "title": "Musk",
+      "overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": "6.8",
+      "votes": 58,
+      "url": "https://www.themoviedb.org/movie/1096228"
     }
   ],
   "nowPlayingMovies": [
@@ -378,7 +378,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.6",
-      "votes": 1092,
+      "votes": 1182,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -389,8 +389,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-18",
-      "rating": "7.4",
-      "votes": 572,
+      "rating": "7.5",
+      "votes": 635,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -401,8 +401,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseDate": "2026-12-04",
-      "rating": "7.9",
-      "votes": 239,
+      "rating": "7.8",
+      "votes": 278,
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
@@ -414,20 +414,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 793,
+      "votes": 797,
       "url": "https://www.themoviedb.org/movie/1300968"
-    },
-    {
-      "id": 656908,
-      "mediaType": "movie",
-      "title": "Ramayana: Rise of a Legend",
-      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "releaseDate": "2026-11-13",
-      "rating": "7.3",
-      "votes": 114,
-      "url": "https://www.themoviedb.org/movie/656908"
     },
     {
       "id": 1117898,
@@ -438,8 +426,32 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.0",
-      "votes": 73,
+      "votes": 77,
       "url": "https://www.themoviedb.org/movie/1117898"
+    },
+    {
+      "id": 1260649,
+      "mediaType": "movie",
+      "title": "Jumanji: Open World",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "releaseDate": "2026-12-23",
+      "rating": "7.6",
+      "votes": 16,
+      "url": "https://www.themoviedb.org/movie/1260649"
+    },
+    {
+      "id": 1765072,
+      "mediaType": "movie",
+      "title": "You Can See Everything",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "releaseDate": "2026-11-20",
+      "rating": "8.3",
+      "votes": 624,
+      "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
       "id": 1301248,
@@ -454,40 +466,28 @@
       "url": "https://www.themoviedb.org/movie/1301248"
     },
     {
-      "id": 1765072,
+      "id": 1562642,
       "mediaType": "movie",
-      "title": "You Can See Everything",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "releaseDate": "2026-11-20",
+      "title": "Ghost Soldier",
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "releaseDate": "2026-11-27",
       "rating": "8.3",
-      "votes": 616,
-      "url": "https://www.themoviedb.org/movie/1765072"
+      "votes": 68,
+      "url": "https://www.themoviedb.org/movie/1562642"
     },
     {
-      "id": 1260649,
+      "id": 1538497,
       "mediaType": "movie",
-      "title": "Jumanji: Open World",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "releaseDate": "2026-12-23",
-      "rating": "7.4",
-      "votes": 9,
-      "url": "https://www.themoviedb.org/movie/1260649"
-    },
-    {
-      "id": 1567605,
-      "mediaType": "movie",
-      "title": "Ebenezer",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "releaseDate": "2026-11-13",
-      "rating": "7.4",
-      "votes": 372,
-      "url": "https://www.themoviedb.org/movie/1567605"
+      "title": "Hexed",
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": "6.5",
+      "votes": 131,
+      "url": "https://www.themoviedb.org/movie/1538497"
     }
   ],
   "links": [
