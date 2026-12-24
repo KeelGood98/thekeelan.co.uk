@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:47:20.035383+00:00",
+  "updated": "2026-12-24T15:54:58.002323+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -12,7 +12,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.6",
-      "votes": 1230,
+      "votes": 1273,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -23,9 +23,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
-      "rating": "7.5",
-      "votes": 680,
+      "rating": "7.4",
+      "votes": 709,
       "url": "https://www.themoviedb.org/movie/1170608"
+    },
+    {
+      "id": 1457866,
+      "mediaType": "movie",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "releaseDate": "2026-11-24",
+      "rating": "7.4",
+      "votes": 143,
+      "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 940009,
@@ -36,8 +48,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseDate": "2026-12-02",
       "rating": "7.9",
-      "votes": 296,
+      "votes": 315,
       "url": "https://www.themoviedb.org/movie/940009"
+    },
+    {
+      "id": 1145110,
+      "mediaType": "movie",
+      "title": "King",
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "releaseDate": "2026-12-23",
+      "rating": "8.2",
+      "votes": 6,
+      "url": "https://www.themoviedb.org/movie/1145110"
     },
     {
       "id": 969681,
@@ -48,20 +72,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "releaseDate": "2026-07-29",
       "rating": "8.4",
-      "votes": 7842,
+      "votes": 7853,
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "id": 1457866,
+      "id": 1117898,
       "mediaType": "movie",
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "releaseDate": "2026-11-24",
-      "rating": "7.6",
-      "votes": 117,
-      "url": "https://www.themoviedb.org/movie/1457866"
+      "title": "The Cat in the Hat",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "releaseDate": "2026-10-31",
+      "rating": "7.0",
+      "votes": 78,
+      "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
       "id": 1368337,
@@ -72,44 +96,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
       "releaseDate": "2026-07-15",
       "rating": "8.0",
-      "votes": 6278,
+      "votes": 6288,
       "url": "https://www.themoviedb.org/movie/1368337"
-    },
-    {
-      "id": 1117898,
-      "mediaType": "movie",
-      "title": "The Cat in the Hat",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "releaseDate": "2026-10-31",
-      "rating": "6.9",
-      "votes": 79,
-      "url": "https://www.themoviedb.org/movie/1117898"
-    },
-    {
-      "id": 1623160,
-      "mediaType": "movie",
-      "title": "Proxies",
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "releaseDate": "2026-12-11",
-      "rating": "7.9",
-      "votes": 343,
-      "url": "https://www.themoviedb.org/movie/1623160"
-    },
-    {
-      "id": 1567605,
-      "mediaType": "movie",
-      "title": "Ebenezer",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "releaseDate": "2026-11-11",
-      "rating": "7.5",
-      "votes": 386,
-      "url": "https://www.themoviedb.org/movie/1567605"
     },
     {
       "id": 1286656,
@@ -119,24 +107,24 @@
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "releaseDate": "2026-11-06",
-      "rating": "8.1",
-      "votes": 282,
+      "rating": "8.0",
+      "votes": 289,
       "url": "https://www.themoviedb.org/movie/1286656"
+    },
+    {
+      "id": 1585239,
+      "mediaType": "movie",
+      "title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+      "releaseDate": "2026-11-04",
+      "rating": "7.9",
+      "votes": 133,
+      "url": "https://www.themoviedb.org/movie/1585239"
     }
   ],
   "trendingTv": [
-    {
-      "id": 337372,
-      "mediaType": "tv",
-      "title": "Eshref Tek",
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "releaseDate": "2026-12-15",
-      "rating": "8.9",
-      "votes": 47,
-      "url": "https://www.themoviedb.org/tv/337372"
-    },
     {
       "id": 224377,
       "mediaType": "tv",
@@ -145,9 +133,57 @@
       "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
       "releaseDate": "2026-12-25",
-      "rating": "6.6",
-      "votes": 9,
+      "rating": "7.0",
+      "votes": 10,
       "url": "https://www.themoviedb.org/tv/224377"
+    },
+    {
+      "id": 337372,
+      "mediaType": "tv",
+      "title": "Eshref Tek",
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "releaseDate": "2026-12-15",
+      "rating": "8.8",
+      "votes": 49,
+      "url": "https://www.themoviedb.org/tv/337372"
+    },
+    {
+      "id": 82596,
+      "mediaType": "tv",
+      "title": "Emily in Paris",
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "poster": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "releaseDate": "2020-10-02",
+      "rating": "7.5",
+      "votes": 1630,
+      "url": "https://www.themoviedb.org/tv/82596"
+    },
+    {
+      "id": 254630,
+      "mediaType": "tv",
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "releaseDate": "2026-11-12",
+      "rating": "6.2",
+      "votes": 63,
+      "url": "https://www.themoviedb.org/tv/254630"
+    },
+    {
+      "id": 296244,
+      "mediaType": "tv",
+      "title": "Frisco King",
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "releaseDate": "2026-12-18",
+      "rating": "8.6",
+      "votes": 23,
+      "url": "https://www.themoviedb.org/tv/296244"
     },
     {
       "id": 259909,
@@ -162,30 +198,6 @@
       "url": "https://www.themoviedb.org/tv/259909"
     },
     {
-      "id": 254630,
-      "mediaType": "tv",
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "releaseDate": "2026-11-12",
-      "rating": "6.1",
-      "votes": 60,
-      "url": "https://www.themoviedb.org/tv/254630"
-    },
-    {
-      "id": 296244,
-      "mediaType": "tv",
-      "title": "Frisco King",
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "releaseDate": "2026-12-18",
-      "rating": "8.5",
-      "votes": 21,
-      "url": "https://www.themoviedb.org/tv/296244"
-    },
-    {
       "id": 292741,
       "mediaType": "tv",
       "title": "Nocturne",
@@ -194,7 +206,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "releaseDate": "2026-10-29",
       "rating": "7.6",
-      "votes": 106,
+      "votes": 112,
       "url": "https://www.themoviedb.org/tv/292741"
     },
     {
@@ -210,40 +222,28 @@
       "url": "https://www.themoviedb.org/tv/153312"
     },
     {
-      "id": 250670,
+      "id": 64840,
       "mediaType": "tv",
-      "title": "Maxton Hall – The World Between Us",
-      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "poster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "releaseDate": "2024-05-09",
-      "rating": "8.3",
-      "votes": 709,
-      "url": "https://www.themoviedb.org/tv/250670"
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "releaseDate": "2016-01-22",
+      "rating": "8.1",
+      "votes": 219,
+      "url": "https://www.themoviedb.org/tv/64840"
     },
     {
-      "id": 124364,
+      "id": 294484,
       "mediaType": "tv",
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "releaseDate": "2022-02-20",
-      "rating": "8.5",
-      "votes": 4562,
-      "url": "https://www.themoviedb.org/tv/124364"
-    },
-    {
-      "id": 456,
-      "mediaType": "tv",
-      "title": "The Simpsons",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "releaseDate": "1989-12-17",
-      "rating": "8.0",
-      "votes": 11275,
-      "url": "https://www.themoviedb.org/tv/456"
+      "title": "Us in Wonderland",
+      "overview": "Lin Sanjiu and her companions are evolved humans with superhuman abilities who travel through different instances in search of the truth behind the crisis and a way to save humanity.",
+      "poster": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
+      "releaseDate": "2026-12-24",
+      "rating": "9.0",
+      "votes": 1,
+      "url": "https://www.themoviedb.org/tv/294484"
     }
   ],
   "upcomingMovies": [
@@ -256,7 +256,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "releaseDate": "2027-01-01",
       "rating": "7.1",
-      "votes": 187,
+      "votes": 193,
       "url": "https://www.themoviedb.org/movie/1381273"
     },
     {
@@ -268,8 +268,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
       "releaseDate": "2027-01-08",
       "rating": "7.9",
-      "votes": 126,
+      "votes": 133,
       "url": "https://www.themoviedb.org/movie/1585239"
+    },
+    {
+      "id": 1421903,
+      "mediaType": "movie",
+      "title": "Werwulf",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "releaseDate": "2027-01-01",
+      "rating": "7.6",
+      "votes": 7,
+      "url": "https://www.themoviedb.org/movie/1421903"
     },
     {
       "id": 1408207,
@@ -284,16 +296,16 @@
       "url": "https://www.themoviedb.org/movie/1408207"
     },
     {
-      "id": 1421903,
+      "id": 1145110,
       "mediaType": "movie",
-      "title": "Werwulf",
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "title": "King",
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tInyP783MTHruydmJMSo7mfag1U.jpg",
       "releaseDate": "2027-01-01",
-      "rating": "7.8",
-      "votes": 6,
-      "url": "https://www.themoviedb.org/movie/1421903"
+      "rating": "7.4",
+      "votes": 4,
+      "url": "https://www.themoviedb.org/movie/1145110"
     },
     {
       "id": 1391239,
@@ -306,18 +318,6 @@
       "rating": "6.5",
       "votes": 13,
       "url": "https://www.themoviedb.org/movie/1391239"
-    },
-    {
-      "id": 1145110,
-      "mediaType": "movie",
-      "title": "King",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "releaseDate": "2027-01-01",
-      "rating": "0.0",
-      "votes": 0,
-      "url": "https://www.themoviedb.org/movie/1145110"
     },
     {
       "id": 1440769,
@@ -378,7 +378,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.6",
-      "votes": 1217,
+      "votes": 1258,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -390,7 +390,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-18",
       "rating": "7.5",
-      "votes": 674,
+      "votes": 701,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -402,8 +402,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.9",
-      "votes": 288,
+      "votes": 313,
       "url": "https://www.themoviedb.org/movie/940009"
+    },
+    {
+      "id": 1457866,
+      "mediaType": "movie",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "releaseDate": "2026-11-25",
+      "rating": "7.5",
+      "votes": 136,
+      "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 1300968,
@@ -414,7 +426,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 798,
+      "votes": 804,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -425,7 +437,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-12-04",
-      "rating": "6.9",
+      "rating": "7.0",
       "votes": 78,
       "url": "https://www.themoviedb.org/movie/1117898"
     },
@@ -437,8 +449,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2026-12-23",
-      "rating": "7.6",
-      "votes": 20,
+      "rating": "7.7",
+      "votes": 23,
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
@@ -450,7 +462,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.3",
-      "votes": 628,
+      "votes": 635,
       "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
@@ -474,20 +486,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseDate": "2026-11-27",
       "rating": "8.3",
-      "votes": 68,
+      "votes": 69,
       "url": "https://www.themoviedb.org/movie/1562642"
-    },
-    {
-      "id": 1538497,
-      "mediaType": "movie",
-      "title": "Hexed",
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": "6.5",
-      "votes": 131,
-      "url": "https://www.themoviedb.org/movie/1538497"
     }
   ],
   "links": [
