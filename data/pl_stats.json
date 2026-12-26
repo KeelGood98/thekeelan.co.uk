@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:17:38.736928+00:00",
+  "updated": "2026-12-26T21:57:15.562435+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -10,8 +10,8 @@
       "nationality": "Norway",
       "team": "Manchester City",
       "teamBadge": "https://crests.football-data.org/65.png",
-      "goals": 15,
-      "assists": 0,
+      "goals": 16,
+      "assists": 1,
       "penalties": 1
     },
     {
@@ -116,16 +116,16 @@
   ],
   "bestAttacks": [
     {
-      "name": "Manchester City",
-      "badge": "https://crests.football-data.org/65.png",
-      "goalsFor": 32,
-      "played": 16
-    },
-    {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalsFor": 32,
-      "played": 16
+      "goalsFor": 36,
+      "played": 17
+    },
+    {
+      "name": "Manchester City",
+      "badge": "https://crests.football-data.org/65.png",
+      "goalsFor": 34,
+      "played": 17
     },
     {
       "name": "Aston Villa",
@@ -143,7 +143,7 @@
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalsFor": 29,
-      "played": 16
+      "played": 17
     }
   ],
   "bestDefences": [
@@ -151,7 +151,7 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalsAgainst": 11,
-      "played": 16
+      "played": 17
     },
     {
       "name": "Arsenal",
@@ -168,22 +168,22 @@
     {
       "name": "Liverpool",
       "badge": "https://crests.football-data.org/64.png",
-      "goalsAgainst": 16,
-      "played": 16
+      "goalsAgainst": 17,
+      "played": 17
     },
     {
-      "name": "Hull City",
-      "badge": "https://crests.football-data.org/322.png",
-      "goalsAgainst": 16,
-      "played": 16
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalsAgainst": 17,
+      "played": 17
     }
   ],
   "goalDifferenceLeaders": [
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalDifference": 21,
-      "played": 16
+      "goalDifference": 25,
+      "played": 17
     },
     {
       "name": "Arsenal",
@@ -192,16 +192,16 @@
       "played": 16
     },
     {
+      "name": "Manchester City",
+      "badge": "https://crests.football-data.org/65.png",
+      "goalDifference": 12,
+      "played": 17
+    },
+    {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalDifference": 12,
-      "played": 16
-    },
-    {
-      "name": "Manchester City",
-      "badge": "https://crests.football-data.org/65.png",
-      "goalDifference": 11,
-      "played": 16
+      "played": 17
     },
     {
       "name": "Aston Villa",
