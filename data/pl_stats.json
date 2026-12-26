@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:59:55.179123+00:00",
+  "updated": "2026-12-26T13:17:38.736928+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -15,6 +15,17 @@
       "penalties": 1
     },
     {
+      "name": "Nicolas Jackson",
+      "firstName": "Nicolas",
+      "lastName": "Jackson",
+      "nationality": "Senegal",
+      "team": "Aston Villa",
+      "teamBadge": "https://crests.football-data.org/58.png",
+      "goals": 10,
+      "assists": 1,
+      "penalties": 0
+    },
+    {
       "name": "Dominic Calvert-Lewin",
       "firstName": "Dominic",
       "lastName": "Calvert-Lewin",
@@ -24,17 +35,6 @@
       "goals": 9,
       "assists": 2,
       "penalties": 1
-    },
-    {
-      "name": "Nicolas Jackson",
-      "firstName": "Nicolas",
-      "lastName": "Jackson",
-      "nationality": "Senegal",
-      "team": "Aston Villa",
-      "teamBadge": "https://crests.football-data.org/58.png",
-      "goals": 9,
-      "assists": 1,
-      "penalties": 0
     },
     {
       "name": "Harvey Barnes",
@@ -128,6 +128,12 @@
       "played": 16
     },
     {
+      "name": "Aston Villa",
+      "badge": "https://crests.football-data.org/58.png",
+      "goalsFor": 31,
+      "played": 17
+    },
+    {
       "name": "Chelsea",
       "badge": "https://crests.football-data.org/61.png",
       "goalsFor": 30,
@@ -136,12 +142,6 @@
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalsFor": 29,
-      "played": 16
-    },
-    {
-      "name": "Aston Villa",
-      "badge": "https://crests.football-data.org/58.png",
       "goalsFor": 29,
       "played": 16
     }
@@ -154,16 +154,16 @@
       "played": 16
     },
     {
-      "name": "Leeds United",
-      "badge": "https://crests.football-data.org/341.png",
-      "goalsAgainst": 12,
-      "played": 16
-    },
-    {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
       "goalsAgainst": 14,
       "played": 16
+    },
+    {
+      "name": "Leeds United",
+      "badge": "https://crests.football-data.org/341.png",
+      "goalsAgainst": 14,
+      "played": 17
     },
     {
       "name": "Liverpool",
@@ -204,10 +204,10 @@
       "played": 16
     },
     {
-      "name": "Leeds United",
-      "badge": "https://crests.football-data.org/341.png",
-      "goalDifference": 10,
-      "played": 16
+      "name": "Aston Villa",
+      "badge": "https://crests.football-data.org/58.png",
+      "goalDifference": 8,
+      "played": 17
     }
   ],
   "manUnitedSummary": {
