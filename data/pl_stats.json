@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:28:36.893952+00:00",
+  "updated": "2026-12-27T22:22:55.517021+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -37,6 +37,17 @@
       "penalties": 1
     },
     {
+      "name": "João Pedro",
+      "firstName": "",
+      "lastName": "João Pedro",
+      "nationality": "Brazil",
+      "team": "Chelsea",
+      "teamBadge": "https://crests.football-data.org/61.png",
+      "goals": 8,
+      "assists": 3,
+      "penalties": 0
+    },
+    {
       "name": "Harvey Barnes",
       "firstName": "Harvey",
       "lastName": "Barnes",
@@ -57,6 +68,17 @@
       "goals": 8,
       "assists": 0,
       "penalties": 0
+    },
+    {
+      "name": "Kai Havertz",
+      "firstName": "Kai",
+      "lastName": "Havertz",
+      "nationality": "Germany",
+      "team": "Arsenal",
+      "teamBadge": "https://crests.football-data.org/57.png",
+      "goals": 7,
+      "assists": 1,
+      "penalties": 1
     },
     {
       "name": "Thierno Barry",
@@ -88,30 +110,8 @@
       "team": "Manchester United",
       "teamBadge": "https://crests.football-data.org/66.png",
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "penalties": 3
-    },
-    {
-      "name": "Oliver McBurnie",
-      "firstName": "Oliver",
-      "lastName": "McBurnie",
-      "nationality": "Scotland",
-      "team": "Hull City",
-      "teamBadge": "https://crests.football-data.org/322.png",
-      "goals": 7,
-      "assists": 3,
-      "penalties": 3
-    },
-    {
-      "name": "Kai Havertz",
-      "firstName": "Kai",
-      "lastName": "Havertz",
-      "nationality": "Germany",
-      "team": "Arsenal",
-      "teamBadge": "https://crests.football-data.org/57.png",
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1
     }
   ],
   "bestAttacks": [
@@ -128,20 +128,20 @@
       "played": 17
     },
     {
+      "name": "Chelsea",
+      "badge": "https://crests.football-data.org/61.png",
+      "goalsFor": 33,
+      "played": 17
+    },
+    {
       "name": "Aston Villa",
       "badge": "https://crests.football-data.org/58.png",
       "goalsFor": 31,
       "played": 17
     },
     {
-      "name": "Chelsea",
-      "badge": "https://crests.football-data.org/61.png",
-      "goalsFor": 30,
-      "played": 16
-    },
-    {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
       "goalsFor": 29,
       "played": 17
     }
@@ -154,15 +154,15 @@
       "played": 17
     },
     {
-      "name": "Arsenal",
-      "badge": "https://crests.football-data.org/57.png",
-      "goalsAgainst": 14,
-      "played": 16
-    },
-    {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 14,
+      "played": 17
+    },
+    {
+      "name": "Arsenal",
+      "badge": "https://crests.football-data.org/57.png",
+      "goalsAgainst": 15,
       "played": 17
     },
     {
@@ -189,7 +189,7 @@
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
       "goalDifference": 14,
-      "played": 16
+      "played": 17
     },
     {
       "name": "Manchester City",
@@ -211,17 +211,17 @@
     }
   ],
   "manUnitedSummary": {
-    "position": 20,
+    "position": 17,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 16,
-    "won": 2,
+    "played": 17,
+    "won": 3,
     "drawn": 5,
     "lost": 9,
-    "goalsFor": 21,
+    "goalsFor": 23,
     "goalsAgainst": 35,
-    "goalDifference": -14,
-    "points": 11
+    "goalDifference": -12,
+    "points": 14
   }
 }
