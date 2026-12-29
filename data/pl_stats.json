@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:07:42.532428+00:00",
+  "updated": "2026-12-29T23:43:57.646715+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -15,6 +15,17 @@
       "penalties": 1
     },
     {
+      "name": "Dominic Calvert-Lewin",
+      "firstName": "Dominic",
+      "lastName": "Calvert-Lewin",
+      "nationality": "England",
+      "team": "Leeds United",
+      "teamBadge": "https://crests.football-data.org/341.png",
+      "goals": 10,
+      "assists": 2,
+      "penalties": 2
+    },
+    {
       "name": "Nicolas Jackson",
       "firstName": "Nicolas",
       "lastName": "Jackson",
@@ -24,17 +35,6 @@
       "goals": 10,
       "assists": 1,
       "penalties": 0
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "firstName": "Dominic",
-      "lastName": "Calvert-Lewin",
-      "nationality": "England",
-      "team": "Leeds United",
-      "teamBadge": "https://crests.football-data.org/341.png",
-      "goals": 9,
-      "assists": 2,
-      "penalties": 1
     },
     {
       "name": "João Pedro",
@@ -118,14 +118,14 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalsFor": 36,
-      "played": 17
+      "goalsFor": 37,
+      "played": 18
     },
     {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
       "goalsFor": 34,
-      "played": 17
+      "played": 18
     },
     {
       "name": "Chelsea",
@@ -150,14 +150,14 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalsAgainst": 11,
-      "played": 17
+      "goalsAgainst": 12,
+      "played": 18
     },
     {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
       "goalsAgainst": 14,
-      "played": 17
+      "played": 18
     },
     {
       "name": "Arsenal",
@@ -183,7 +183,7 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalDifference": 25,
-      "played": 17
+      "played": 18
     },
     {
       "name": "Arsenal",
@@ -192,21 +192,21 @@
       "played": 17
     },
     {
+      "name": "Leeds United",
+      "badge": "https://crests.football-data.org/341.png",
+      "goalDifference": 13,
+      "played": 18
+    },
+    {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
       "goalDifference": 12,
-      "played": 17
+      "played": 18
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalDifference": 12,
-      "played": 17
-    },
-    {
-      "name": "Aston Villa",
-      "badge": "https://crests.football-data.org/58.png",
-      "goalDifference": 8,
       "played": 17
     }
   ],
