@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:25:48.460031+00:00",
+  "updated": "2026-12-29T03:12:25.578610+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -8,11 +8,11 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.5",
-      "votes": 1551,
+      "votes": 1579,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -24,8 +24,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
       "rating": "7.4",
-      "votes": 905,
+      "votes": 945,
       "url": "https://www.themoviedb.org/movie/1170608"
+    },
+    {
+      "id": 1300968,
+      "mediaType": "movie",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "releaseDate": "2026-11-18",
+      "rating": "7.6",
+      "votes": 869,
+      "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
       "id": 1457866,
@@ -35,81 +47,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "releaseDate": "2026-11-24",
-      "rating": "7.4",
-      "votes": 429,
+      "rating": "7.3",
+      "votes": 466,
       "url": "https://www.themoviedb.org/movie/1457866"
-    },
-    {
-      "id": 1300968,
-      "mediaType": "movie",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "releaseDate": "2026-11-18",
-      "rating": "7.6",
-      "votes": 847,
-      "url": "https://www.themoviedb.org/movie/1300968"
-    },
-    {
-      "id": 1368337,
-      "mediaType": "movie",
-      "title": "The Odyssey",
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-      "releaseDate": "2026-07-15",
-      "rating": "8.0",
-      "votes": 6411,
-      "url": "https://www.themoviedb.org/movie/1368337"
-    },
-    {
-      "id": 969681,
-      "mediaType": "movie",
-      "title": "Spider-Man: Brand New Day",
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "releaseDate": "2026-07-29",
-      "rating": "8.4",
-      "votes": 7951,
-      "url": "https://www.themoviedb.org/movie/969681"
-    },
-    {
-      "id": 1567605,
-      "mediaType": "movie",
-      "title": "Ebenezer",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "releaseDate": "2026-11-11",
-      "rating": "7.5",
-      "votes": 436,
-      "url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
-      "id": 1562642,
-      "mediaType": "movie",
-      "title": "Ghost Soldier",
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "releaseDate": "2026-11-04",
-      "rating": "7.7",
-      "votes": 171,
-      "url": "https://www.themoviedb.org/movie/1562642"
-    },
-    {
-      "id": 940009,
-      "mediaType": "movie",
-      "title": "Ray Gunn",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "releaseDate": "2026-12-02",
-      "rating": "7.9",
-      "votes": 486,
-      "url": "https://www.themoviedb.org/movie/940009"
     },
     {
       "id": 1248832,
@@ -120,8 +60,68 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "releaseDate": "2026-09-28",
       "rating": "7.5",
-      "votes": 618,
+      "votes": 627,
       "url": "https://www.themoviedb.org/movie/1248832"
+    },
+    {
+      "id": 1562642,
+      "mediaType": "movie",
+      "title": "Ghost Soldier",
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "releaseDate": "2026-11-04",
+      "rating": "7.7",
+      "votes": 181,
+      "url": "https://www.themoviedb.org/movie/1562642"
+    },
+    {
+      "id": 1567605,
+      "mediaType": "movie",
+      "title": "Ebenezer",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "releaseDate": "2026-11-11",
+      "rating": "7.5",
+      "votes": 440,
+      "url": "https://www.themoviedb.org/movie/1567605"
+    },
+    {
+      "id": 969681,
+      "mediaType": "movie",
+      "title": "Spider-Man: Brand New Day",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "releaseDate": "2026-07-29",
+      "rating": "8.4",
+      "votes": 7958,
+      "url": "https://www.themoviedb.org/movie/969681"
+    },
+    {
+      "id": 940009,
+      "mediaType": "movie",
+      "title": "Ray Gunn",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "releaseDate": "2026-12-02",
+      "rating": "7.9",
+      "votes": 505,
+      "url": "https://www.themoviedb.org/movie/940009"
+    },
+    {
+      "id": 1368337,
+      "mediaType": "movie",
+      "title": "The Odyssey",
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "releaseDate": "2026-07-15",
+      "rating": "8.0",
+      "votes": 6422,
+      "url": "https://www.themoviedb.org/movie/1368337"
     }
   ],
   "trendingTv": [
@@ -134,8 +134,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "releaseDate": "2026-12-25",
       "rating": "7.9",
-      "votes": 342,
+      "votes": 350,
       "url": "https://www.themoviedb.org/tv/224377"
+    },
+    {
+      "id": 337372,
+      "mediaType": "tv",
+      "title": "Eshref Tek",
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "releaseDate": "2026-12-15",
+      "rating": "9.0",
+      "votes": 58,
+      "url": "https://www.themoviedb.org/tv/337372"
     },
     {
       "id": 259909,
@@ -150,16 +162,16 @@
       "url": "https://www.themoviedb.org/tv/259909"
     },
     {
-      "id": 337372,
+      "id": 64840,
       "mediaType": "tv",
-      "title": "Eshref Tek",
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "releaseDate": "2026-12-15",
-      "rating": "8.9",
-      "votes": 57,
-      "url": "https://www.themoviedb.org/tv/337372"
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "releaseDate": "2016-01-22",
+      "rating": "8.1",
+      "votes": 220,
+      "url": "https://www.themoviedb.org/tv/64840"
     },
     {
       "id": 82596,
@@ -174,54 +186,6 @@
       "url": "https://www.themoviedb.org/tv/82596"
     },
     {
-      "id": 254630,
-      "mediaType": "tv",
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "releaseDate": "2026-11-12",
-      "rating": "6.1",
-      "votes": 78,
-      "url": "https://www.themoviedb.org/tv/254630"
-    },
-    {
-      "id": 207347,
-      "mediaType": "tv",
-      "title": "Blue Box",
-      "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-      "poster": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-      "releaseDate": "2024-10-03",
-      "rating": "7.8",
-      "votes": 122,
-      "url": "https://www.themoviedb.org/tv/207347"
-    },
-    {
-      "id": 296244,
-      "mediaType": "tv",
-      "title": "Frisco King",
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "releaseDate": "2026-12-18",
-      "rating": "8.3",
-      "votes": 33,
-      "url": "https://www.themoviedb.org/tv/296244"
-    },
-    {
-      "id": 292741,
-      "mediaType": "tv",
-      "title": "Nocturne",
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-      "releaseDate": "2026-10-29",
-      "rating": "7.5",
-      "votes": 140,
-      "url": "https://www.themoviedb.org/tv/292741"
-    },
-    {
       "id": 256726,
       "mediaType": "tv",
       "title": "Tantara",
@@ -234,16 +198,52 @@
       "url": "https://www.themoviedb.org/tv/256726"
     },
     {
-      "id": 456,
+      "id": 296244,
       "mediaType": "tv",
-      "title": "The Simpsons",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "poster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "releaseDate": "1989-12-17",
-      "rating": "8.0",
-      "votes": 11292,
-      "url": "https://www.themoviedb.org/tv/456"
+      "title": "Frisco King",
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "releaseDate": "2026-12-18",
+      "rating": "8.2",
+      "votes": 34,
+      "url": "https://www.themoviedb.org/tv/296244"
+    },
+    {
+      "id": 254630,
+      "mediaType": "tv",
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "releaseDate": "2026-11-12",
+      "rating": "6.1",
+      "votes": 79,
+      "url": "https://www.themoviedb.org/tv/254630"
+    },
+    {
+      "id": 292741,
+      "mediaType": "tv",
+      "title": "Nocturne",
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "poster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "releaseDate": "2026-10-29",
+      "rating": "7.5",
+      "votes": 141,
+      "url": "https://www.themoviedb.org/tv/292741"
+    },
+    {
+      "id": 73223,
+      "mediaType": "tv",
+      "title": "Black Clover",
+      "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+      "poster": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "releaseDate": "2017-10-03",
+      "rating": "8.5",
+      "votes": 2365,
+      "url": "https://www.themoviedb.org/tv/73223"
     }
   ],
   "upcomingMovies": [
@@ -378,7 +378,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.5",
-      "votes": 1540,
+      "votes": 1576,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -390,7 +390,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-18",
       "rating": "7.4",
-      "votes": 902,
+      "votes": 941,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -402,7 +402,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "releaseDate": "2026-11-25",
       "rating": "7.4",
-      "votes": 428,
+      "votes": 458,
       "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
@@ -414,7 +414,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseDate": "2026-11-27",
       "rating": "7.7",
-      "votes": 167,
+      "votes": 179,
       "url": "https://www.themoviedb.org/movie/1562642"
     },
     {
@@ -425,8 +425,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2026-12-23",
-      "rating": "6.8",
-      "votes": 97,
+      "rating": "6.7",
+      "votes": 104,
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
@@ -438,19 +438,19 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.9",
-      "votes": 485,
+      "votes": 502,
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
       "id": 1300968,
       "mediaType": "movie",
       "title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 839,
+      "votes": 866,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -462,7 +462,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.0",
-      "votes": 91,
+      "votes": 92,
       "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
@@ -473,8 +473,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "releaseDate": "2026-11-20",
-      "rating": "8.2",
-      "votes": 672,
+      "rating": "8.3",
+      "votes": 674,
       "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
