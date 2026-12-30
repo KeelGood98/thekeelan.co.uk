@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:46:25.886548+00:00",
+  "updated": "2026-12-30T01:36:08.784342+00:00",
   "source": "TMDB",
   "region": "GB",
   "trendingMovies": [
@@ -8,11 +8,11 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.5",
-      "votes": 1617,
+      "votes": 1646,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -24,7 +24,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-15",
       "rating": "7.4",
-      "votes": 962,
+      "votes": 1002,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -36,8 +36,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 893,
+      "votes": 928,
       "url": "https://www.themoviedb.org/movie/1300968"
+    },
+    {
+      "id": 1457866,
+      "mediaType": "movie",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "releaseDate": "2026-11-24",
+      "rating": "7.3",
+      "votes": 500,
+      "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 1248832,
@@ -48,7 +60,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "releaseDate": "2026-09-28",
       "rating": "7.4",
-      "votes": 641,
+      "votes": 654,
       "url": "https://www.themoviedb.org/movie/1248832"
     },
     {
@@ -60,32 +72,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "releaseDate": "2026-11-11",
       "rating": "7.5",
-      "votes": 450,
+      "votes": 460,
       "url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
-      "id": 969681,
-      "mediaType": "movie",
-      "title": "Spider-Man: Brand New Day",
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "releaseDate": "2026-07-29",
-      "rating": "8.4",
-      "votes": 7967,
-      "url": "https://www.themoviedb.org/movie/969681"
-    },
-    {
-      "id": 1457866,
-      "mediaType": "movie",
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "releaseDate": "2026-11-24",
-      "rating": "7.3",
-      "votes": 483,
-      "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 1562642,
@@ -95,9 +83,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseDate": "2026-11-04",
-      "rating": "7.7",
-      "votes": 189,
+      "rating": "7.6",
+      "votes": 195,
       "url": "https://www.themoviedb.org/movie/1562642"
+    },
+    {
+      "id": 969681,
+      "mediaType": "movie",
+      "title": "Spider-Man: Brand New Day",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "releaseDate": "2026-07-29",
+      "rating": "8.4",
+      "votes": 7976,
+      "url": "https://www.themoviedb.org/movie/969681"
     },
     {
       "id": 1368337,
@@ -108,20 +108,20 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
       "releaseDate": "2026-07-15",
       "rating": "8.0",
-      "votes": 6440,
+      "votes": 6445,
       "url": "https://www.themoviedb.org/movie/1368337"
     },
     {
-      "id": 1400336,
+      "id": 1579433,
       "mediaType": "movie",
-      "title": "Focker In-Law",
-      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "releaseDate": "2026-11-21",
-      "rating": "6.9",
-      "votes": 198,
-      "url": "https://www.themoviedb.org/movie/1400336"
+      "title": "Mission: Cross 2",
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "releaseDate": "2026-12-25",
+      "rating": "7.4",
+      "votes": 21,
+      "url": "https://www.themoviedb.org/movie/1579433"
     }
   ],
   "trendingTv": [
@@ -134,32 +134,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
       "releaseDate": "2026-12-25",
       "rating": "7.9",
-      "votes": 369,
+      "votes": 380,
       "url": "https://www.themoviedb.org/tv/224377"
-    },
-    {
-      "id": 337372,
-      "mediaType": "tv",
-      "title": "Eshref Tek",
-      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-      "releaseDate": "2026-12-15",
-      "rating": "9.0",
-      "votes": 58,
-      "url": "https://www.themoviedb.org/tv/337372"
-    },
-    {
-      "id": 259909,
-      "mediaType": "tv",
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "releaseDate": "2025-07-13",
-      "rating": "8.6",
-      "votes": 863,
-      "url": "https://www.themoviedb.org/tv/259909"
     },
     {
       "id": 82596,
@@ -170,8 +146,32 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
       "releaseDate": "2020-10-02",
       "rating": "7.5",
-      "votes": 1645,
+      "votes": 1646,
       "url": "https://www.themoviedb.org/tv/82596"
+    },
+    {
+      "id": 259909,
+      "mediaType": "tv",
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "releaseDate": "2025-07-13",
+      "rating": "8.6",
+      "votes": 866,
+      "url": "https://www.themoviedb.org/tv/259909"
+    },
+    {
+      "id": 337372,
+      "mediaType": "tv",
+      "title": "Eshref Tek",
+      "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+      "poster": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "releaseDate": "2026-12-15",
+      "rating": "9.0",
+      "votes": 59,
+      "url": "https://www.themoviedb.org/tv/337372"
     },
     {
       "id": 64840,
@@ -198,6 +198,18 @@
       "url": "https://www.themoviedb.org/tv/296244"
     },
     {
+      "id": 84773,
+      "mediaType": "tv",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseDate": "2022-09-01",
+      "rating": "7.2",
+      "votes": 4271,
+      "url": "https://www.themoviedb.org/tv/84773"
+    },
+    {
       "id": 254630,
       "mediaType": "tv",
       "title": "12 12 12",
@@ -206,20 +218,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "releaseDate": "2026-11-12",
       "rating": "6.3",
-      "votes": 82,
+      "votes": 83,
       "url": "https://www.themoviedb.org/tv/254630"
-    },
-    {
-      "id": 107113,
-      "mediaType": "tv",
-      "title": "Only Murders in the Building",
-      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "releaseDate": "2021-08-31",
-      "rating": "8.4",
-      "votes": 2413,
-      "url": "https://www.themoviedb.org/tv/107113"
     },
     {
       "id": 256726,
@@ -234,16 +234,16 @@
       "url": "https://www.themoviedb.org/tv/256726"
     },
     {
-      "id": 124364,
+      "id": 224021,
       "mediaType": "tv",
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "releaseDate": "2022-02-20",
-      "rating": "8.5",
-      "votes": 4585,
-      "url": "https://www.themoviedb.org/tv/124364"
+      "title": "The Åre Murders",
+      "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "poster": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
+      "releaseDate": "2025-02-06",
+      "rating": "6.7",
+      "votes": 158,
+      "url": "https://www.themoviedb.org/tv/224021"
     }
   ],
   "upcomingMovies": [
@@ -268,7 +268,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/1FJ1T657TcQFqavlf4blZayajOr.jpg",
       "releaseDate": "2027-01-01",
       "rating": "7.6",
-      "votes": 46,
+      "votes": 48,
       "url": "https://www.themoviedb.org/movie/1421903"
     },
     {
@@ -280,7 +280,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "releaseDate": "2027-01-08",
       "rating": "7.7",
-      "votes": 168,
+      "votes": 175,
       "url": "https://www.themoviedb.org/movie/1585239"
     },
     {
@@ -292,7 +292,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "releaseDate": "2027-01-01",
       "rating": "7.1",
-      "votes": 222,
+      "votes": 224,
       "url": "https://www.themoviedb.org/movie/1381273"
     },
     {
@@ -304,7 +304,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
       "releaseDate": "2027-01-15",
       "rating": "7.2",
-      "votes": 32,
+      "votes": 34,
       "url": "https://www.themoviedb.org/movie/1391239"
     },
     {
@@ -374,11 +374,11 @@
       "mediaType": "movie",
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseDate": "2026-12-16",
       "rating": "6.5",
-      "votes": 1615,
+      "votes": 1639,
       "url": "https://www.themoviedb.org/movie/1003596"
     },
     {
@@ -390,7 +390,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-18",
       "rating": "7.4",
-      "votes": 959,
+      "votes": 990,
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
@@ -402,7 +402,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "releaseDate": "2026-11-25",
       "rating": "7.3",
-      "votes": 484,
+      "votes": 491,
       "url": "https://www.themoviedb.org/movie/1457866"
     },
     {
@@ -414,7 +414,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-18",
       "rating": "7.6",
-      "votes": 891,
+      "votes": 914,
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
@@ -426,7 +426,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2026-12-23",
       "rating": "6.8",
-      "votes": 115,
+      "votes": 122,
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
@@ -437,8 +437,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseDate": "2026-11-27",
-      "rating": "7.7",
-      "votes": 188,
+      "rating": "7.6",
+      "votes": 193,
       "url": "https://www.themoviedb.org/movie/1562642"
     },
     {
@@ -450,7 +450,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.9",
-      "votes": 513,
+      "votes": 521,
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
@@ -462,7 +462,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "releaseDate": "2026-11-20",
       "rating": "8.2",
-      "votes": 685,
+      "votes": 688,
       "url": "https://www.themoviedb.org/movie/1765072"
     },
     {
@@ -474,7 +474,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-12-04",
       "rating": "7.0",
-      "votes": 93,
+      "votes": 92,
       "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
