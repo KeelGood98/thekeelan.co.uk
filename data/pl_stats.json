@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:27:45.353634+00:00",
+  "updated": "2026-12-30T23:41:30.806279+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -26,6 +26,17 @@
       "penalties": 2
     },
     {
+      "name": "Harvey Barnes",
+      "firstName": "Harvey",
+      "lastName": "Barnes",
+      "nationality": "England",
+      "team": "Newcastle",
+      "teamBadge": "https://crests.football-data.org/67.png",
+      "goals": 10,
+      "assists": 3,
+      "penalties": 1
+    },
+    {
       "name": "Nicolas Jackson",
       "firstName": "Nicolas",
       "lastName": "Jackson",
@@ -43,20 +54,20 @@
       "nationality": "Brazil",
       "team": "Chelsea",
       "teamBadge": "https://crests.football-data.org/61.png",
-      "goals": 8,
+      "goals": 9,
       "assists": 3,
       "penalties": 0
     },
     {
-      "name": "Harvey Barnes",
-      "firstName": "Harvey",
-      "lastName": "Barnes",
-      "nationality": "England",
-      "team": "Newcastle",
-      "teamBadge": "https://crests.football-data.org/67.png",
+      "name": "Bruno Fernandes",
+      "firstName": "",
+      "lastName": "Bruno Fernandes",
+      "nationality": "Portugal",
+      "team": "Manchester United",
+      "teamBadge": "https://crests.football-data.org/66.png",
       "goals": 8,
-      "assists": 3,
-      "penalties": 1
+      "assists": 5,
+      "penalties": 3
     },
     {
       "name": "Alysson",
@@ -77,7 +88,7 @@
       "team": "Arsenal",
       "teamBadge": "https://crests.football-data.org/57.png",
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1
     },
     {
@@ -92,26 +103,15 @@
       "penalties": 0
     },
     {
-      "name": "Alexander Isak",
-      "firstName": "Alexander",
-      "lastName": "Isak",
-      "nationality": "Sweden",
-      "team": "Liverpool",
-      "teamBadge": "https://crests.football-data.org/64.png",
+      "name": "Morgan Rogers",
+      "firstName": "Morgan",
+      "lastName": "Rogers",
+      "nationality": "England",
+      "team": "Chelsea",
+      "teamBadge": "https://crests.football-data.org/61.png",
       "goals": 7,
-      "assists": 0,
+      "assists": 4,
       "penalties": 0
-    },
-    {
-      "name": "Bruno Fernandes",
-      "firstName": "",
-      "lastName": "Bruno Fernandes",
-      "nationality": "Portugal",
-      "team": "Manchester United",
-      "teamBadge": "https://crests.football-data.org/66.png",
-      "goals": 7,
-      "assists": 5,
-      "penalties": 3
     }
   ],
   "bestAttacks": [
@@ -122,28 +122,28 @@
       "played": 18
     },
     {
+      "name": "Chelsea",
+      "badge": "https://crests.football-data.org/61.png",
+      "goalsFor": 37,
+      "played": 18
+    },
+    {
       "name": "Manchester City",
       "badge": "https://crests.football-data.org/65.png",
       "goalsFor": 34,
       "played": 18
     },
     {
-      "name": "Chelsea",
-      "badge": "https://crests.football-data.org/61.png",
-      "goalsFor": 33,
-      "played": 17
-    },
-    {
       "name": "Aston Villa",
       "badge": "https://crests.football-data.org/58.png",
-      "goalsFor": 31,
-      "played": 17
+      "goalsFor": 33,
+      "played": 18
     },
     {
-      "name": "Arsenal",
-      "badge": "https://crests.football-data.org/57.png",
-      "goalsFor": 29,
-      "played": 17
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
+      "goalsFor": 32,
+      "played": 18
     }
   ],
   "bestDefences": [
@@ -162,20 +162,20 @@
     {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
-      "goalsAgainst": 15,
-      "played": 17
-    },
-    {
-      "name": "Liverpool",
-      "badge": "https://crests.football-data.org/64.png",
-      "goalsAgainst": 17,
-      "played": 17
+      "goalsAgainst": 16,
+      "played": 18
     },
     {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
-      "goalsAgainst": 17,
-      "played": 17
+      "goalsAgainst": 18,
+      "played": 18
+    },
+    {
+      "name": "Tottenham",
+      "badge": "https://crests.football-data.org/73.png",
+      "goalsAgainst": 18,
+      "played": 18
     }
   ],
   "goalDifferenceLeaders": [
@@ -188,8 +188,14 @@
     {
       "name": "Arsenal",
       "badge": "https://crests.football-data.org/57.png",
+      "goalDifference": 15,
+      "played": 18
+    },
+    {
+      "name": "Brentford",
+      "badge": "https://crests.football-data.org/402.png",
       "goalDifference": 14,
-      "played": 17
+      "played": 18
     },
     {
       "name": "Leeds United",
@@ -202,26 +208,20 @@
       "badge": "https://crests.football-data.org/65.png",
       "goalDifference": 12,
       "played": 18
-    },
-    {
-      "name": "Brentford",
-      "badge": "https://crests.football-data.org/402.png",
-      "goalDifference": 12,
-      "played": 17
     }
   ],
   "manUnitedSummary": {
-    "position": 17,
+    "position": 15,
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 17,
-    "won": 3,
+    "played": 18,
+    "won": 4,
     "drawn": 5,
     "lost": 9,
-    "goalsFor": 23,
+    "goalsFor": 25,
     "goalsAgainst": 35,
-    "goalDifference": -12,
-    "points": 14
+    "goalDifference": -10,
+    "points": 17
   }
 }
