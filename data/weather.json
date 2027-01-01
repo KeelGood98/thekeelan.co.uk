@@ -1,17 +1,17 @@
 {
-  "updated": "2027-01-01T03:45:23.357858+00:00",
+  "updated": "2027-01-01T12:41:51.941463+00:00",
   "source": "Open-Meteo",
   "location": "Leeds",
   "latitude": 53.8008,
   "longitude": -1.5491,
   "current": {
-    "time": "2027-01-01T03:45",
+    "time": "2027-01-01T12:30",
     "temperature": 3.0,
-    "feelsLike": 0.0,
-    "humidity": 88.0,
+    "feelsLike": -0.0,
+    "humidity": 72.0,
     "precipitation": 0.0,
-    "windSpeed": 4.0,
-    "windGusts": 8.0,
+    "windSpeed": 6.0,
+    "windGusts": 12.0,
     "weatherCode": 3,
     "description": "Overcast",
     "icon": "☁️"
@@ -19,8 +19,8 @@
   "forecast": [
     {
       "date": "2027-01-01",
-      "description": "Light drizzle",
-      "icon": "🌦️",
+      "description": "Overcast",
+      "icon": "☁️",
       "maxTemp": 4.0,
       "minTemp": 1.0,
       "rainChance": 12.0,
@@ -29,21 +29,21 @@
     },
     {
       "date": "2027-01-02",
-      "description": "Overcast",
-      "icon": "☁️",
+      "description": "Partly cloudy",
+      "icon": "⛅",
       "maxTemp": 4.0,
       "minTemp": -0.0,
-      "rainChance": 0.0,
+      "rainChance": 2.0,
       "sunrise": "2027-01-02T08:23",
       "sunset": "2027-01-02T15:56"
     },
     {
       "date": "2027-01-03",
-      "description": "Light drizzle",
-      "icon": "🌦️",
-      "maxTemp": 4.0,
-      "minTemp": -0.0,
-      "rainChance": 67.0,
+      "description": "Slight snow",
+      "icon": "🌨️",
+      "maxTemp": 3.0,
+      "minTemp": -1.0,
+      "rainChance": 74.0,
       "sunrise": "2027-01-03T08:23",
       "sunset": "2027-01-03T15:57"
     }
