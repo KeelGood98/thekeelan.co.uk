@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:02:47.553847+00:00",
+  "updated": "2027-01-01T23:47:18.607005+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -21,8 +21,8 @@
       "nationality": "England",
       "team": "Leeds United",
       "teamBadge": "https://crests.football-data.org/341.png",
-      "goals": 10,
-      "assists": 2,
+      "goals": 11,
+      "assists": 3,
       "penalties": 2
     },
     {
@@ -156,8 +156,8 @@
     {
       "name": "Leeds United",
       "badge": "https://crests.football-data.org/341.png",
-      "goalsAgainst": 14,
-      "played": 18
+      "goalsAgainst": 15,
+      "played": 19
     },
     {
       "name": "Arsenal",
@@ -192,15 +192,15 @@
       "played": 18
     },
     {
+      "name": "Leeds United",
+      "badge": "https://crests.football-data.org/341.png",
+      "goalDifference": 15,
+      "played": 19
+    },
+    {
       "name": "Brentford",
       "badge": "https://crests.football-data.org/402.png",
       "goalDifference": 14,
-      "played": 18
-    },
-    {
-      "name": "Leeds United",
-      "badge": "https://crests.football-data.org/341.png",
-      "goalDifference": 13,
       "played": 18
     },
     {
