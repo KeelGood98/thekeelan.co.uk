@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:47:13.664701+00:00",
+  "updated": "2027-01-02T13:50:17.708959+00:00",
   "source": "football-data.org",
   "teams": [
     {
@@ -18,6 +18,20 @@
     },
     {
       "position": 2,
+      "name": "Brighton",
+      "fullName": "Brighton & Hove Albion FC",
+      "badge": "https://crests.football-data.org/397.png",
+      "played": 19,
+      "won": 10,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": 39,
+      "goalsAgainst": 14,
+      "goalDifference": 25,
+      "points": 35
+    },
+    {
+      "position": 3,
       "name": "Manchester City",
       "fullName": "Manchester City FC",
       "badge": "https://crests.football-data.org/65.png",
@@ -29,20 +43,6 @@
       "goalsAgainst": 22,
       "goalDifference": 12,
       "points": 35
-    },
-    {
-      "position": 3,
-      "name": "Brighton",
-      "fullName": "Brighton & Hove Albion FC",
-      "badge": "https://crests.football-data.org/397.png",
-      "played": 18,
-      "won": 10,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 37,
-      "goalsAgainst": 12,
-      "goalDifference": 25,
-      "points": 34
     },
     {
       "position": 4,
@@ -203,14 +203,14 @@
       "name": "Manchester United",
       "fullName": "Manchester United FC",
       "badge": "https://crests.football-data.org/66.png",
-      "played": 18,
+      "played": 19,
       "won": 4,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 9,
-      "goalsFor": 25,
-      "goalsAgainst": 35,
+      "goalsFor": 27,
+      "goalsAgainst": 37,
       "goalDifference": -10,
-      "points": 17
+      "points": 18
     },
     {
       "position": 16,

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:47:18.607005+00:00",
+  "updated": "2027-01-02T13:50:19.682874+00:00",
   "source": "football-data.org",
   "competition": "Premier League",
   "topScorers": [
@@ -118,8 +118,8 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalsFor": 37,
-      "played": 18
+      "goalsFor": 39,
+      "played": 19
     },
     {
       "name": "Chelsea",
@@ -150,8 +150,8 @@
     {
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
-      "goalsAgainst": 12,
-      "played": 18
+      "goalsAgainst": 14,
+      "played": 19
     },
     {
       "name": "Leeds United",
@@ -183,7 +183,7 @@
       "name": "Brighton",
       "badge": "https://crests.football-data.org/397.png",
       "goalDifference": 25,
-      "played": 18
+      "played": 19
     },
     {
       "name": "Arsenal",
@@ -215,13 +215,13 @@
     "name": "Manchester United",
     "fullName": "Manchester United FC",
     "badge": "https://crests.football-data.org/66.png",
-    "played": 18,
+    "played": 19,
     "won": 4,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 9,
-    "goalsFor": 25,
-    "goalsAgainst": 35,
+    "goalsFor": 27,
+    "goalsAgainst": 37,
     "goalDifference": -10,
-    "points": 17
+    "points": 18
   }
 }
